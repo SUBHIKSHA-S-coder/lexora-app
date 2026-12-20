@@ -1,0 +1,377 @@
+file,type,format,field,decision_field,expected,extracted
+invoice/scanned_image/invoice_scan_0013.png,invoice,scan,vendor,False,Coral Office Solutions,Coral Otfice Solutions
+invoice/scanned_image/invoice_scan_0024.png,invoice,scan,invoice_no,False,INV-2025-10291,INV 2025
+invoice/scanned_image/invoice_scan_0024.png,invoice,scan,vendor_gstin,True,24WWZHS6316C1Z2,24WWZHS6316C1ZZ
+invoice/scanned_image/invoice_scan_0029.png,invoice,scan,vendor,False,Indus Cloud Services Ltd,Indus Cloud Services Ltd ]
+invoice/scanned_image/invoice_scan_0032.png,invoice,scan,tax,True,77418.0,77418.06
+invoice/scanned_image/invoice_scan_0034.png,invoice,scan,vendor,False,Deccan Electricals,"Address: 37, Industrial Area, Kochi, Kerala 7"
+invoice/scanned_image/invoice_scan_0034.png,invoice,scan,vendor_gstin,True,32VZFTL1259Y1ZB,
+invoice/scanned_image/invoice_scan_0034.png,invoice,scan,tax,True,249386.4,
+invoice/scanned_image/invoice_scan_0036.png,invoice,scan,vendor_gstin,True,27AQKSA4527K1ZJ,27AQKSA4527K1Z3
+invoice/scanned_image/invoice_scan_0039.png,invoice,scan,invoice_no,False,INV-2024-10306,INV-2024
+invoice/scanned_image/invoice_scan_0042.png,invoice,scan,vendor_gstin,True,29FRRQP2421K1ZB,29FRROP2421K1ZB
+invoice/scanned_image/invoice_scan_0045.png,invoice,scan,vendor_gstin,True,19CKFAL9920J1ZL,
+invoice/scanned_image/invoice_scan_0050.png,invoice,scan,invoice_date,True,18/04/2025,
+invoice/scanned_image/invoice_scan_0050.png,invoice,scan,due_date,True,18/05/2025,
+invoice/scanned_image/invoice_scan_0050.png,invoice,scan,vendor,False,Nimbus Systems Pvt Ltd,Nimbus Systems Pvt Lid
+invoice/scanned_image/invoice_scan_0050.png,invoice,scan,vendor_gstin,True,19MWXXB9207N1ZX,11MWXXB9207N1ZX
+invoice/scanned_image/invoice_scan_0055.png,invoice,scan,vendor,False,Skyline Networks Pvt Ltd,Skyline Networks Pvt Lid
+invoice/scanned_image/invoice_scan_0060.png,invoice,scan,invoice_no,False,INV-2025-10327,INV-2025
+invoice/scanned_image/invoice_scan_0066.png,invoice,scan,vendor_gstin,True,07PUUQG9745I1ZC,
+invoice/scanned_image/invoice_scan_0067.png,invoice,scan,vendor_gstin,True,19ACCYQ5113T1Z7,10ACCYQ5115T1Z7
+invoice/scanned_image/invoice_scan_0067.png,invoice,scan,grand_total,True,59212.4,9212.4
+invoice/scanned_image/invoice_scan_0069.png,invoice,scan,subtotal,True,405330.0,
+invoice/scanned_image/invoice_scan_0076.png,invoice,scan,vendor_gstin,True,36VIBDG2197Z1ZE,
+invoice/scanned_image/invoice_scan_0079.png,invoice,scan,vendor,False,Vertex Analytics Pvt Ltd,Vertex Analytics Pvt Lid
+invoice/scanned_image/invoice_scan_0081.png,invoice,scan,vendor_gstin,True,27TFKYG7599O1ZM,27TFKYG7599O1ZZ
+invoice/scanned_image/invoice_scan_0081.png,invoice,scan,po_number,True,PO-49304,PO-
+invoice/scanned_image/invoice_scan_0083.png,invoice,scan,vendor_gstin,True,19NTQJP3372U1ZT,19NTQUP3372U1ZT
+invoice/scanned_image/invoice_scan_0084.png,invoice,scan,vendor_gstin,True,07CALFM5435E1ZK,07CALFM5435E1ZZ
+invoice/scanned_image/invoice_scan_0084.png,invoice,scan,grand_total,True,319520.4,
+invoice/scanned_image/invoice_scan_0093.png,invoice,scan,invoice_no,False,INV-2024-10360,INV-2024
+invoice/scanned_image/invoice_scan_0093.png,invoice,scan,vendor_gstin,True,27UIDQQ8890I1ZJ,
+invoice/scanned_image/invoice_scan_0095.png,invoice,scan,invoice_no,False,INV-2024-10362,INV-2024
+invoice/scanned_image/invoice_scan_0096.png,invoice,scan,vendor,False,Kaveri Infotech Pvt Ltd,~~] Kaveri Infotech Pvt Lid 71
+invoice/scanned_image/invoice_scan_0097.png,invoice,scan,invoice_no,False,INV-2024-10364,INV-2024
+invoice/scanned_image/invoice_scan_0097.png,invoice,scan,vendor,False,Bluepeak Solutions Ltd,Bluepeak Solutions Lid
+invoice/scanned_image/invoice_scan_0099.png,invoice,scan,invoice_no,False,INV-2024-10366,INV-2024
+invoice/scanned_image/invoice_scan_0105.png,invoice,scan,vendor,False,Neelgiri Facilities Mgmt,Neeigiri Facilities Mgmt
+invoice/scanned_image/invoice_scan_0106.png,invoice,scan,vendor,False,Arcadia Software Pvt Ltd,Arcadia Software Pvt Lid
+invoice/scanned_image/invoice_scan_0108.png,invoice,scan,invoice_no,False,INV-2025-10375,INV-2025
+invoice/scanned_image/invoice_scan_0109.png,invoice,scan,invoice_date,True,19/11/2025,
+invoice/scanned_image/invoice_scan_0109.png,invoice,scan,vendor,False,BrightPath Training LLP,BrightPath Training LLP a iii
+invoice/scanned_image/invoice_scan_0109.png,invoice,scan,vendor_gstin,True,19CNEUU3993D1ZA,
+invoice/scanned_image/invoice_scan_0109.png,invoice,scan,po_number,True,PO-43716,
+invoice/scanned_image/invoice_scan_0110.png,invoice,scan,vendor,False,Quantum Retail Pvt Ltd,Quantum Retail Pvt Lid
+invoice/scanned_image/invoice_scan_0121.png,invoice,scan,invoice_date,True,12/01/2025,
+invoice/scanned_image/invoice_scan_0121.png,invoice,scan,due_date,True,01/01/2025,
+invoice/scanned_image/invoice_scan_0121.png,invoice,scan,vendor,False,Trident Supplies Co.,
+invoice/scanned_image/invoice_scan_0121.png,invoice,scan,vendor_gstin,True,07ABAYG6954D1ZC,
+invoice/scanned_image/invoice_scan_0121.png,invoice,scan,po_number,True,PO-46090,
+invoice/scanned_image/invoice_scan_0122.png,invoice,scan,vendor,False,Deccan Electricals,Deccan Electricals — —
+invoice/scanned_image/invoice_scan_0124.png,invoice,scan,vendor,False,Orion Datatech Pvt Ltd,Orion Datatech Pvt Lid
+invoice/scanned_image/invoice_scan_0131.png,invoice,scan,vendor_gstin,True,27HDYQA9373Y1Z5,
+invoice/scanned_image/invoice_scan_0131.png,invoice,scan,tax,True,33377.4,218807.4
+invoice/scanned_image/invoice_scan_0133.png,invoice,scan,invoice_date,True,11/11/2024,
+invoice/scanned_image/invoice_scan_0133.png,invoice,scan,vendor,False,Saffron Media House,Sattron Media House
+contract/scanned_image/contract_scan_0005.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,
+contract/scanned_image/contract_scan_0006.png,contract,scan,jurisdiction,False,Ahmedabad,Courts of Anmedabad
+contract/scanned_image/contract_scan_0016.png,contract,scan,jurisdiction,False,Pune,
+contract/scanned_image/contract_scan_0020.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Lid ae
+contract/scanned_image/contract_scan_0020.png,contract,scan,jurisdiction,False,Hyderabad,Courts of Hyderabad —
+contract/scanned_image/contract_scan_0022.png,contract,scan,agreement_type,False,EMPLOYMENT AGREEMENT,EMPLOYMENT AGREEMENT > .
+contract/scanned_image/contract_scan_0029.png,contract,scan,party_b,False,Rahul Iyer,Rahul lyer
+contract/scanned_image/contract_scan_0033.png,contract,scan,party_b,False,Lotus Healthcare Pvt Ltd,Lotus Healthcare Pyt Ltd
+contract/scanned_image/contract_scan_0035.png,contract,scan,jurisdiction,False,Ahmedabad,Courts of Anmedabad
+contract/scanned_image/contract_scan_0038.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Lid
+contract/scanned_image/contract_scan_0040.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Ltd. a
+contract/scanned_image/contract_scan_0040.png,contract,scan,party_b,False,Quantum Retail Pvt Ltd,Quantum Retail Pvt Ltd —
+contract/scanned_image/contract_scan_0040.png,contract,scan,jurisdiction,False,Kolkata,
+contract/scanned_image/contract_scan_0042.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Lid
+contract/scanned_image/contract_scan_0043.png,contract,scan,liability,True,"limited to Rs. 10,00,000","limited to Rs 10,00,000"
+contract/scanned_image/contract_scan_0054.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Lid
+contract/scanned_image/contract_scan_0056.png,contract,scan,party_b,False,Ganesh Iyer,Ganesh lyer
+contract/scanned_image/contract_scan_0058.png,contract,scan,liability,True,limited to 100% of the contract value,
+contract/scanned_image/contract_scan_0063.png,contract,scan,agreement_type,False,LEASE AGREEMENT,
+contract/scanned_image/contract_scan_0066.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Lid
+contract/scanned_image/contract_scan_0068.png,contract,scan,agreement_type,False,VENDOR AGREEMENT,- VENDOR AGREEMENT
+contract/scanned_image/contract_scan_0069.png,contract,scan,party_b,False,Orion Datatech Pvt Ltd,Orion Datatech Pvt Ltd —
+contract/scanned_image/contract_scan_0069.png,contract,scan,jurisdiction,False,Ahmedabad,— Courts of Ahmedabad 7
+contract/scanned_image/contract_scan_0070.png,contract,scan,liability,True,limited to 100% of the contract value,
+contract/scanned_image/contract_scan_0072.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Lid
+contract/scanned_image/contract_scan_0073.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Ltd _ a GG
+contract/scanned_image/contract_scan_0073.png,contract,scan,party_b,False,Orion Datatech Pvt Ltd,Orion Datatech Pvt Lid .
+contract/scanned_image/contract_scan_0073.png,contract,scan,jurisdiction,False,Mumbai,
+contract/scanned_image/contract_scan_0074.png,contract,scan,liability,True,limited to the total fees paid in the preceding 12 months,
+contract/scanned_image/contract_scan_0080.png,contract,scan,party_b,False,Manoj Iyer,Manoj lyer
+contract/scanned_image/contract_scan_0088.png,contract,scan,agreement_type,False,LEASE AGREEMENT,© LEASE AGREEMENT — oe a 7 .
+contract/scanned_image/contract_scan_0088.png,contract,scan,party_b,False,Greenleaf Foods Pvt Ltd,Greenleaf Foods Pvt Ltd oo
+contract/scanned_image/contract_scan_0088.png,contract,scan,liability,True,limited to the total fees paid in the preceding 12 months,limited to the total fees paid : in the. preceding 12 months. oe
+contract/scanned_image/contract_scan_0088.png,contract,scan,jurisdiction,False,Coimbatore,» Courts of Coimbatore
+contract/scanned_image/contract_scan_0097.png,contract,scan,jurisdiction,False,Ahmedabad,Courts of Anmedabad
+contract/scanned_image/contract_scan_0103.png,contract,scan,party_b,False,Lotus Healthcare Pvt Ltd,Lotus Healthcare Pvt Ltd a }
+contract/scanned_image/contract_scan_0106.png,contract,scan,jurisdiction,False,New Delhi,Courts of New Dethi
+contract/scanned_image/contract_scan_0111.png,contract,scan,contract_no,False,CON-3378,
+contract/scanned_image/contract_scan_0111.png,contract,scan,agreement_type,False,SERVICE AGREEMENT,SERVICE AGREEMENT ==
+contract/scanned_image/contract_scan_0111.png,contract,scan,party_b,False,Coral Office Solutions,' Coral Office Solutions ;
+contract/scanned_image/contract_scan_0111.png,contract,scan,jurisdiction,False,Kolkata,Courts of Kolkata a
+contract/scanned_image/contract_scan_0112.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Ltd -
+contract/scanned_image/contract_scan_0115.png,contract,scan,agreement_type,False,SOFTWARE LICENSE AGREEMENT,SOFTWARE LICENSE AGREEMENT -
+contract/scanned_image/contract_scan_0119.png,contract,scan,contract_no,False,CON-3386,
+contract/scanned_image/contract_scan_0127.png,contract,scan,liability,True,limited to 100% of the contract value,limited to 100% of the contract value. !
+contract/scanned_image/contract_scan_0131.png,contract,scan,party_a,False,TechCorp India Pvt Ltd,TechCorp India Pvt Lid
+contract/scanned_image/contract_scan_0131.png,contract,scan,liability,True,"limited to Rs. 10,00,000","limited to Rs. 10. 00,000"
+leave/scanned_image/leave_scan_0003.png,leave,scan,employee_name,False,Aditya Iyer,Aditya lyer
+leave/scanned_image/leave_scan_0007.png,leave,scan,employee_name,False,Aditya Iyer,Aditya lyer
+leave/scanned_image/leave_scan_0007.png,leave,scan,leave_balance,True,11,
+leave/scanned_image/leave_scan_0009.png,leave,scan,employee_name,False,Ganesh Fernandes,ID: EMP2319
+leave/scanned_image/leave_scan_0009.png,leave,scan,to_date,True,19/08/2025,
+leave/scanned_image/leave_scan_0009.png,leave,scan,leave_balance,True,5,2
+leave/scanned_image/leave_scan_0010.png,leave,scan,to_date,True,21/07/2024,
+leave/scanned_image/leave_scan_0010.png,leave,scan,num_days,True,5,
+leave/scanned_image/leave_scan_0010.png,leave,scan,leave_balance,True,9,
+leave/scanned_image/leave_scan_0010.png,leave,scan,applied_on,True,13/07/2024,
+leave/scanned_image/leave_scan_0013.png,leave,scan,leave_balance,True,1,
+leave/scanned_image/leave_scan_0017.png,leave,scan,employee_id,False,EMP5555,
+leave/scanned_image/leave_scan_0025.png,leave,scan,employee_id,False,EMP1443,
+leave/scanned_image/leave_scan_0028.png,leave,scan,employee_name,False,Imran Mehta,imran Mehta’ ; ae
+leave/scanned_image/leave_scan_0032.png,leave,scan,leave_balance,True,15,
+leave/scanned_image/leave_scan_0034.png,leave,scan,applied_on,True,04/05/2025,04/08/2025
+leave/scanned_image/leave_scan_0036.png,leave,scan,leave_balance,True,3,
+leave/scanned_image/leave_scan_0041.png,leave,scan,employee_id,False,EMP1472,
+leave/scanned_image/leave_scan_0042.png,leave,scan,employee_id,False,EMP5732,
+leave/scanned_image/leave_scan_0048.png,leave,scan,application_no,False,LV-70315,
+leave/scanned_image/leave_scan_0048.png,leave,scan,from_date,True,21/08/2025,Date: —-21/08/2028—=S—*=—<“‘:™S*# a —Y
+leave/scanned_image/leave_scan_0048.png,leave,scan,to_date,True,22/08/2025,
+leave/scanned_image/leave_scan_0057.png,leave,scan,employee_id,False,EMP5220,
+leave/scanned_image/leave_scan_0058.png,leave,scan,employee_name,False,Suresh Iyer,Suresh lyer
+leave/scanned_image/leave_scan_0068.png,leave,scan,leave_balance,True,4,
+leave/scanned_image/leave_scan_0069.png,leave,scan,leave_balance,True,18,2
+leave/scanned_image/leave_scan_0070.png,leave,scan,application_no,False,LV-70337,LV-7033
+leave/scanned_image/leave_scan_0071.png,leave,scan,leave_balance,True,10,
+leave/scanned_image/leave_scan_0080.png,leave,scan,employee_id,False,EMP5946,
+leave/scanned_image/leave_scan_0081.png,leave,scan,application_no,False,LV-70348,
+leave/scanned_image/leave_scan_0085.png,leave,scan,employee_name,False,Revathi Iyer,Revathi lyer
+leave/scanned_image/leave_scan_0085.png,leave,scan,to_date,True,20/01/2026,
+leave/scanned_image/leave_scan_0085.png,leave,scan,leave_balance,True,2,4
+leave/scanned_image/leave_scan_0087.png,leave,scan,application_no,False,LV-70354,LV-70
+leave/scanned_image/leave_scan_0100.png,leave,scan,employee_name,False,Ravi Singh,ID: EMP3610
+leave/scanned_image/leave_scan_0100.png,leave,scan,to_date,True,10/09/2024,
+leave/scanned_image/leave_scan_0100.png,leave,scan,applied_on,True,14/08/2024,
+leave/scanned_image/leave_scan_0102.png,leave,scan,employee_name,False,Vikram Iyer,Vikram lyer
+leave/scanned_image/leave_scan_0103.png,leave,scan,employee_name,False,Vikram Iyer,Vikram lyer
+leave/scanned_image/leave_scan_0110.png,leave,scan,num_days,True,5,65
+leave/scanned_image/leave_scan_0116.png,leave,scan,employee_id,False,EMP5678,
+leave/scanned_image/leave_scan_0125.png,leave,scan,leave_balance,True,5,
+leave/scanned_image/leave_scan_0129.png,leave,scan,leave_balance,True,7,
+leave/scanned_image/leave_scan_0132.png,leave,scan,application_no,False,LV-70399,
+report/scanned_image/report_scan_0007.png,report,scan,reviewed_by,True,Karthik Iyer,Karthik lyer
+report/scanned_image/report_scan_0012.png,report,scan,department,False,Sales,———*| Sales. a =
+report/scanned_image/report_scan_0012.png,report,scan,prepared_by,False,Divya Chatterjee,Divya Chatterjee 7 =
+report/scanned_image/report_scan_0012.png,report,scan,reviewed_by,True,Aishwarya Iyer,Aishwarya lyer — : —
+report/scanned_image/report_scan_0013.png,report,scan,period,False,December 2025,
+report/scanned_image/report_scan_0013.png,report,scan,department,False,Operations,
+report/scanned_image/report_scan_0019.png,report,scan,period,False,August 2025,
+report/scanned_image/report_scan_0019.png,report,scan,department,False,Operations,Operations rn
+report/scanned_image/report_scan_0019.png,report,scan,prepared_by,False,Manoj Reddy,Manoj Reddy _ =
+report/scanned_image/report_scan_0029.png,report,scan,reviewed_by,True,Priya Mehta,Priya Mehta j
+report/scanned_image/report_scan_0032.png,report,scan,period,False,January 2025,s | danvary 2025
+report/scanned_image/report_scan_0032.png,report,scan,department,False,Finance,
+report/scanned_image/report_scan_0045.png,report,scan,period,False,August 2025,——SSS~i wt
+report/scanned_image/report_scan_0045.png,report,scan,department,False,Human Resources,
+report/scanned_image/report_scan_0047.png,report,scan,period,False,December 2024,
+report/scanned_image/report_scan_0055.png,report,scan,period,False,December 2024,[Desembe 2024 1
+report/scanned_image/report_scan_0055.png,report,scan,prepared_by,False,Lakshmi Iyer,Lakshmi lyer
+report/scanned_image/report_scan_0056.png,report,scan,department,False,Finance,Finance ; ° ;
+report/scanned_image/report_scan_0071.png,report,scan,period,False,June 2025,June 2025 ———— ——
+report/scanned_image/report_scan_0071.png,report,scan,department,False,IT Support,IT Support OO aa
+report/scanned_image/report_scan_0071.png,report,scan,prepared_by,False,Aditya Subramanian,Aditya Subramanian on a
+report/scanned_image/report_scan_0078.png,report,scan,period,False,August 2025,
+report/scanned_image/report_scan_0078.png,report,scan,department,False,Engineering,
+report/scanned_image/report_scan_0079.png,report,scan,period,False,February 2024,
+report/scanned_image/report_scan_0079.png,report,scan,department,False,Sales,
+report/scanned_image/report_scan_0087.png,report,scan,period,False,March 2025,
+report/scanned_image/report_scan_0087.png,report,scan,department,False,Human Resources,
+report/scanned_image/report_scan_0090.png,report,scan,department,False,Human Resources,a Human Resources
+report/scanned_image/report_scan_0090.png,report,scan,prepared_by,False,Ajay Iyer,Ajay lyer
+report/scanned_image/report_scan_0092.png,report,scan,prepared_by,False,Nisha Chatterjee,Nisha Chatterjee 7
+report/scanned_image/report_scan_0095.png,report,scan,period,False,April 2025,
+report/scanned_image/report_scan_0095.png,report,scan,department,False,Sales,
+report/scanned_image/report_scan_0097.png,report,scan,period,False,June 2024,
+report/scanned_image/report_scan_0097.png,report,scan,department,False,Human Resources,
+report/scanned_image/report_scan_0097.png,report,scan,prepared_by,False,Sanjay Sharma,Reviewed By
+report/scanned_image/report_scan_0097.png,report,scan,reviewed_by,True,Ravi Gupta,ee
+report/scanned_image/report_scan_0098.png,report,scan,period,False,April 2024,
+report/scanned_image/report_scan_0098.png,report,scan,department,False,Engineering,
+report/scanned_image/report_scan_0098.png,report,scan,prepared_by,False,John Iyer,John lyer
+report/scanned_image/report_scan_0108.png,report,scan,reviewed_by,True,Nisha Gupta,Nisha Gupta —
+report/scanned_image/report_scan_0109.png,report,scan,period,False,September 2024,Sopomber 2026 SS
+report/scanned_image/report_scan_0109.png,report,scan,department,False,Operations,Operatons SOS
+report/scanned_image/report_scan_0112.png,report,scan,period,False,July 2025,=| Sy 2005
+report/scanned_image/report_scan_0112.png,report,scan,department,False,Finance,
+report/scanned_image/report_scan_0113.png,report,scan,period,False,June 2025,
+report/scanned_image/report_scan_0113.png,report,scan,department,False,Finance,
+report/scanned_image/report_scan_0121.png,report,scan,period,False,October 2025,
+report/scanned_image/report_scan_0121.png,report,scan,department,False,Sales,
+report/scanned_image/report_scan_0121.png,report,scan,reviewed_by,True,Karthik Reddy,[Kartik eaty SS
+report/scanned_image/report_scan_0124.png,report,scan,period,False,December 2025,
+report/scanned_image/report_scan_0124.png,report,scan,department,False,Human Resources,s [Human Rescues
+report/scanned_image/report_scan_0127.png,report,scan,period,False,January 2024,
+report/scanned_image/report_scan_0127.png,report,scan,department,False,Human Resources,
+report/scanned_image/report_scan_0127.png,report,scan,prepared_by,False,Vikram Gupta,[Vikan Gap
+report/scanned_image/report_scan_0131.png,report,scan,department,False,Operations,[Operations
+report/scanned_image/report_scan_0132.png,report,scan,period,False,June 2025,
+report/scanned_image/report_scan_0132.png,report,scan,department,False,Finance,
+report/scanned_image/report_scan_0133.png,report,scan,period,False,August 2025,
+report/scanned_image/report_scan_0133.png,report,scan,department,False,Sales,
+report/scanned_image/report_scan_0133.png,report,scan,reviewed_by,True,Arjun Subramanian,aun Subramanian
+email/scanned_image/email_scan_0006.png,email,scan,attachments,False,proposal.pdf,proposal .pdf
+email/scanned_image/email_scan_0013.png,email,scan,message_id,False,EML-50280,
+email/scanned_image/email_scan_0014.png,email,scan,to,False,Keerthana Iyer,Keerthana lyer <keerthana.iyer@techcorp.in>
+email/scanned_image/email_scan_0015.png,email,scan,from,False,Sneha Chatterjee,—_| Sneha Chatterjee <sneha.chatterjee@brightpath.in>
+email/scanned_image/email_scan_0015.png,email,scan,to,False,John Naidu,
+email/scanned_image/email_scan_0015.png,email,scan,subject,False,Complaint regarding REF-42860,. | Complain regarding REF 42860
+email/scanned_image/email_scan_0015.png,email,scan,date,False,15/12/2025,"Mon, 18 De 2006 1000 am"
+email/scanned_image/email_scan_0015.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0015.png,email,scan,attachments,False,screenshot.png,None
+email/scanned_image/email_scan_0016.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0017.png,email,scan,message_id,False,EML-50284,
+email/scanned_image/email_scan_0017.png,email,scan,from,False,Nisha Khan,
+email/scanned_image/email_scan_0017.png,email,scan,to,False,Mary Menon,Mary Menon <mary .menonetechcorp. in?
+email/scanned_image/email_scan_0018.png,email,scan,from,False,Divya Chatterjee,i Divya Chatterjee <divya.chatterjee@quantum .in>
+email/scanned_image/email_scan_0018.png,email,scan,to,False,Swathi Verma,
+email/scanned_image/email_scan_0019.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0019.png,email,scan,attachments,False,screenshot.png,None
+email/scanned_image/email_scan_0023.png,email,scan,to,False,Ananya Iyer,Ananya lyer <ananya.iyer@techcorp.in>
+email/scanned_image/email_scan_0025.png,email,scan,subject,False,Payment status of invoice REF-22846,Payment status of invoice REF - 22846
+email/scanned_image/email_scan_0030.png,email,scan,subject,False,Legal notice - breach of contract REF-87200,Legal notice - breach of contract REF -87200
+email/scanned_image/email_scan_0030.png,email,scan,attachments,False,proposal.pdf,Proposal .pdf
+email/scanned_image/email_scan_0031.png,email,scan,from,False,John Rao,a _ John Rao <john. raceneelgiri . in> _ 7 7 .
+email/scanned_image/email_scan_0031.png,email,scan,to,False,John Menon,
+email/scanned_image/email_scan_0031.png,email,scan,subject,False,Payment status of invoice REF-62863,s” oe Payment status of invoice REF-62863 To Gg
+email/scanned_image/email_scan_0031.png,email,scan,priority,False,Low,Normal
+email/scanned_image/email_scan_0031.png,email,scan,attachments,False,None,None ; oo
+email/scanned_image/email_scan_0034.png,email,scan,from,False,Manoj Bose,Manoj Bose <manoj.boseebrightpath. in> ; - =
+email/scanned_image/email_scan_0034.png,email,scan,to,False,Lakshmi Menon,
+email/scanned_image/email_scan_0034.png,email,scan,subject,False,Payment status of invoice REF-80676,; _ Payment. status of invoice REF- 80676 or : a
+email/scanned_image/email_scan_0034.png,email,scan,date,False,01/06/2025,
+email/scanned_image/email_scan_0034.png,email,scan,priority,False,Low,Normal
+email/scanned_image/email_scan_0035.png,email,scan,attachments,False,proposal.pdf,=| proposalpdf SCS LLL
+email/scanned_image/email_scan_0036.png,email,scan,subject,False,Meeting request: new office setup,Meeting request new fice setup
+email/scanned_image/email_scan_0036.png,email,scan,date,False,10/11/2024,"Sun, 10 Nov 2004330 PM"
+email/scanned_image/email_scan_0036.png,email,scan,attachments,False,proposal.pdf,None
+email/scanned_image/email_scan_0037.png,email,scan,to,False,Keerthana Iyer,Keerthana lyer <keerthana.iyer@techcorp.in>
+email/scanned_image/email_scan_0039.png,email,scan,message_id,False,EML-50306,
+email/scanned_image/email_scan_0039.png,email,scan,to,False,Naveen Naidu,Naveen Naidu <naveen.naiduetechcorp. in> ay
+email/scanned_image/email_scan_0039.png,email,scan,subject,False,Legal notice - breach of contract REF-19383,Ta Legal notice - breach of contract REF- 19383 a
+email/scanned_image/email_scan_0039.png,email,scan,priority,False,High,High a
+email/scanned_image/email_scan_0039.png,email,scan,attachments,False,screenshot.png,screenshot .png Oo . a
+email/scanned_image/email_scan_0042.png,email,scan,from,False,Aishwarya Gupta,
+email/scanned_image/email_scan_0042.png,email,scan,subject,False,Payment status of invoice REF-16663,Payment status of invoice REF - 16663
+email/scanned_image/email_scan_0042.png,email,scan,attachments,False,proposal.pdf,proposal .pdf
+email/scanned_image/email_scan_0044.png,email,scan,attachments,False,screenshot.png,None
+email/scanned_image/email_scan_0046.png,email,scan,from,False,Keerthana Reddy,
+email/scanned_image/email_scan_0046.png,email,scan,subject,False,Legal notice - breach of contract REF-76030,Legal notice - breach of contract REF- 76030
+email/scanned_image/email_scan_0046.png,email,scan,attachments,False,proposal.pdf,proposal .pdf
+email/scanned_image/email_scan_0048.png,email,scan,from,False,Lakshmi Iyer,ss Lakshmi Iyer <lakshmi.iyer@skyline.in>
+email/scanned_image/email_scan_0048.png,email,scan,subject,False,Payment status of invoice REF-59708,. ; Payment status of invoice REF-59708 7 me ;
+email/scanned_image/email_scan_0048.png,email,scan,date,False,21/02/2024,
+email/scanned_image/email_scan_0048.png,email,scan,priority,False,Low,Low — a . | ot
+email/scanned_image/email_scan_0048.png,email,scan,attachments,False,quotation.pdf,None
+email/scanned_image/email_scan_0049.png,email,scan,message_id,False,EML-50316,
+email/scanned_image/email_scan_0049.png,email,scan,from,False,Revathi Krishnan,
+email/scanned_image/email_scan_0049.png,email,scan,to,False,Meena Chatterjee,"the Management,"
+email/scanned_image/email_scan_0049.png,email,scan,subject,False,Legal notice - breach of contract REF-64452,» Legal notice - breach of contract REP-64452
+email/scanned_image/email_scan_0049.png,email,scan,date,False,08/05/2024,
+email/scanned_image/email_scan_0049.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0049.png,email,scan,attachments,False,quotation.pdf,None
+email/scanned_image/email_scan_0052.png,email,scan,from,False,Vikram Iyer,Vikram lyer <vikram.iyer@techcorp.in>
+email/scanned_image/email_scan_0053.png,email,scan,message_id,False,EML-50320,
+email/scanned_image/email_scan_0054.png,email,scan,from,False,Deepa Nair,
+email/scanned_image/email_scan_0054.png,email,scan,attachments,False,screenshot.png,Screenshot .png
+email/scanned_image/email_scan_0056.png,email,scan,from,False,Sneha Iyer,Sneha lyer <sneha.iyer@techcorp.in>
+email/scanned_image/email_scan_0057.png,email,scan,from,False,Fatima Singh,Fatina Singh catmasingh@echcopin SS SSCSCS~S~*Y
+email/scanned_image/email_scan_0057.png,email,scan,to,False,Vikram Gupta,
+email/scanned_image/email_scan_0057.png,email,scan,subject,False,Update: new office setup,Undatenowoticesetp SSC~—~—SCS
+email/scanned_image/email_scan_0057.png,email,scan,date,False,09/11/2024,
+email/scanned_image/email_scan_0057.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0057.png,email,scan,attachments,False,proposal.pdf,None
+email/scanned_image/email_scan_0058.png,email,scan,from,False,Revathi Pillai,Revathi Pillai <revathi.pillai@techcorp.in>: -_ ;
+email/scanned_image/email_scan_0058.png,email,scan,to,False,Lakshmi Subramanian,
+email/scanned_image/email_scan_0058.png,email,scan,subject,False,Update: annual audit plan,; _ Update: annual audit plan —— F
+email/scanned_image/email_scan_0058.png,email,scan,priority,False,Normal,Normal . aay
+email/scanned_image/email_scan_0060.png,email,scan,to,False,Meena Verma,
+email/scanned_image/email_scan_0060.png,email,scan,subject,False,Leave intimation - 03/07/2024,! Leave intimation - 03/07/2024
+email/scanned_image/email_scan_0060.png,email,scan,date,False,25/06/2024,
+email/scanned_image/email_scan_0062.png,email,scan,attachments,False,quotation.pdf,quotation. pdf
+email/scanned_image/email_scan_0063.png,email,scan,from,False,Arjun Patel,” Arjun Patel <arjun.patelekaveri. in> ae. —
+email/scanned_image/email_scan_0063.png,email,scan,to,False,Sanjay Naidu,
+email/scanned_image/email_scan_0063.png,email,scan,subject,False,Payment status of invoice REF-87491,
+email/scanned_image/email_scan_0063.png,email,scan,priority,False,High,= High . . wo a 7
+email/scanned_image/email_scan_0063.png,email,scan,attachments,False,screenshot.png,. | gereenshot .png oe _ yy. 7
+email/scanned_image/email_scan_0067.png,email,scan,from,False,Imran Chatterjee,lmnvan Chatterjee <imran chatteree@techoorp n>
+email/scanned_image/email_scan_0067.png,email,scan,to,False,Imran Das,
+email/scanned_image/email_scan_0067.png,email,scan,subject,False,IT issue - Outlook keeps crashing on startup,IT issue - Outlook keeps erashing on startup
+email/scanned_image/email_scan_0067.png,email,scan,date,False,26/12/2025,
+email/scanned_image/email_scan_0067.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0070.png,email,scan,attachments,False,screenshot.png,screenshot .png
+email/scanned_image/email_scan_0072.png,email,scan,to,False,Vikram Iyer,Vikram lyer <vikram.iyer@techcorp.in>
+email/scanned_image/email_scan_0073.png,email,scan,attachments,False,screenshot.png,None
+email/scanned_image/email_scan_0075.png,email,scan,message_id,False,EML-50342,
+email/scanned_image/email_scan_0075.png,email,scan,from,False,Lakshmi Mehta,si Lakshmi Mehta <lakshmi.mehta@techcorp. in>
+email/scanned_image/email_scan_0075.png,email,scan,to,False,Meena Gupta,
+email/scanned_image/email_scan_0075.png,email,scan,date,False,07/06/2024,
+email/scanned_image/email_scan_0075.png,email,scan,priority,False,Low,Normal
+email/scanned_image/email_scan_0078.png,email,scan,to,False,Lakshmi Iyer,Lakshmi lyer <lakshmi.iyer@techcorp.in>
+email/scanned_image/email_scan_0080.png,email,scan,email_category,True,Leave Notification,Purchase Request
+email/scanned_image/email_scan_0080.png,email,scan,from,False,Swathi Iyer,—__——=SS=*d Swat yer cowathiver@echeopiny
+email/scanned_image/email_scan_0080.png,email,scan,to,False,Pooja Mehta,——=~=*ds Pooja Mea <poojamena@echcominy
+email/scanned_image/email_scan_0080.png,email,scan,subject,False,Leave intimation - 06/12/2024,", ———=—=SCS=*ideawwintmaton -o@aeeas"
+email/scanned_image/email_scan_0080.png,email,scan,date,False,26/11/2024,
+email/scanned_image/email_scan_0080.png,email,scan,attachments,False,quotation.pdf,quotation pt
+email/scanned_image/email_scan_0081.png,email,scan,attachments,False,screenshot.png,screenshot .png
+email/scanned_image/email_scan_0082.png,email,scan,to,False,Sneha Fernandes,Sneha Fernandes <sneha.fernandes@techcorp.in> °
+email/scanned_image/email_scan_0082.png,email,scan,priority,False,Low,Normal
+email/scanned_image/email_scan_0082.png,email,scan,attachments,False,None,None ;
+email/scanned_image/email_scan_0083.png,email,scan,to,False,Meena Singh,
+email/scanned_image/email_scan_0083.png,email,scan,date,False,07/12/2024,
+email/scanned_image/email_scan_0083.png,email,scan,priority,False,Low,Normal
+email/scanned_image/email_scan_0085.png,email,scan,to,False,Keerthana Iyer,Keerthana lyer <keerthana.iyer@techcorp.in>
+email/scanned_image/email_scan_0086.png,email,scan,to,False,Karthik Iyer,Karthik lyer <karthik.iyer@techcorp.in>
+email/scanned_image/email_scan_0088.png,email,scan,message_id,False,EML-50355,EML-5035
+email/scanned_image/email_scan_0089.png,email,scan,from,False,Mary Menon,
+email/scanned_image/email_scan_0089.png,email,scan,subject,False,Approval required: Q3 budget,
+email/scanned_image/email_scan_0089.png,email,scan,attachments,False,screenshot.png,Screenshot .png
+email/scanned_image/email_scan_0090.png,email,scan,message_id,False,EML-50357,
+email/scanned_image/email_scan_0090.png,email,scan,attachments,False,screenshot.png,screenshot .png
+email/scanned_image/email_scan_0091.png,email,scan,attachments,False,None,~ None ;
+email/scanned_image/email_scan_0092.png,email,scan,from,False,Divya Iyer,Divya lyer <divya.iyer@techcorp.in>
+email/scanned_image/email_scan_0093.png,email,scan,from,False,Aditya Khan,- . ‘Aditya Khan <aditya.khan@silverline. in>
+email/scanned_image/email_scan_0093.png,email,scan,to,False,Naveen Fernandes,"the Management, ey . . _—"
+email/scanned_image/email_scan_0093.png,email,scan,priority,False,High,High eee ~~
+email/scanned_image/email_scan_0094.png,email,scan,from,False,Rahul Bose,~ | Rahul Bose <rahul.bose@quantum.in> OO
+email/scanned_image/email_scan_0095.png,email,scan,from,False,Fatima Iyer,Fatima Iyer <fatima.iyer@techcorp. in> Oo.
+email/scanned_image/email_scan_0095.png,email,scan,subject,False,Update: marketing campaign,"Update: marketing campaign , °"
+email/scanned_image/email_scan_0095.png,email,scan,attachments,False,None,None ; : ; ;
+email/scanned_image/email_scan_0097.png,email,scan,from,False,Aishwarya Gupta,
+email/scanned_image/email_scan_0097.png,email,scan,to,False,Mary Sharma,.. Mary Sharma <mary.sharma@techcorp.in> an
+email/scanned_image/email_scan_0097.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0097.png,email,scan,attachments,False,screenshot.png,None
+email/scanned_image/email_scan_0100.png,email,scan,to,False,Meena Mehta,
+email/scanned_image/email_scan_0100.png,email,scan,date,False,03/03/2025,
+email/scanned_image/email_scan_0100.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0102.png,email,scan,subject,False,Approval required: ERP migration project,! Approval required: ERP migration project
+email/scanned_image/email_scan_0102.png,email,scan,date,False,07/06/2024,
+email/scanned_image/email_scan_0102.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0103.png,email,scan,date,False,08/04/2025,
+email/scanned_image/email_scan_0107.png,email,scan,message_id,False,EML-50374,
+email/scanned_image/email_scan_0109.png,email,scan,from,False,Aishwarya Mehta,
+email/scanned_image/email_scan_0109.png,email,scan,priority,False,Low,Normal
+email/scanned_image/email_scan_0110.png,email,scan,from,False,Nisha Singh,sd Nisha Singh <nisha.singhe@quantum. in>
+email/scanned_image/email_scan_0110.png,email,scan,to,False,Divya Fernandes,"the Management,"
+email/scanned_image/email_scan_0110.png,email,scan,subject,False,Legal notice - breach of contract REF-13476,s Legal notice - breach of contract REF-13476
+email/scanned_image/email_scan_0110.png,email,scan,date,False,14/08/2025,
+email/scanned_image/email_scan_0110.png,email,scan,priority,False,High,Normal
+email/scanned_image/email_scan_0113.png,email,scan,attachments,False,quotation.pdf,quotation. pdf
+email/scanned_image/email_scan_0116.png,email,scan,to,False,Sanjay Nair,Sanjay Nair <Sanjay.nair@techcorp.iny
+email/scanned_image/email_scan_0117.png,email,scan,message_id,False,EML-50384,
+email/scanned_image/email_scan_0117.png,email,scan,from,False,Aditya Kumar,Aditya Kumar Saditya.kumaretechcorp. in>
+email/scanned_image/email_scan_0117.png,email,scan,attachments,False,screenshot.png,Screenshot .png
+email/scanned_image/email_scan_0119.png,email,scan,from,False,Harish Patel,
+email/scanned_image/email_scan_0119.png,email,scan,to,False,Sneha Menon,on : Sneha Menon <sneha.menon@techcorp.in> — |: ren a —— ;
+email/scanned_image/email_scan_0119.png,email,scan,subject,False,Approval required: Q3 budget,= =~ _--~——s Approval required: Q3 budget = . i= ; oe
+email/scanned_image/email_scan_0119.png,email,scan,priority,False,High,High: E - ;
+email/scanned_image/email_scan_0119.png,email,scan,attachments,False,proposal.pdf,; proposal.pdf : oe . j ; i
+email/scanned_image/email_scan_0122.png,email,scan,attachments,False,quotation.pdf,quotation. pdf
+email/scanned_image/email_scan_0123.png,email,scan,attachments,False,screenshot.png,screenshot .png
+email/scanned_image/email_scan_0126.png,email,scan,attachments,False,proposal.pdf,proposal.paf
+email/scanned_image/email_scan_0127.png,email,scan,message_id,False,EML-50394,
+email/scanned_image/email_scan_0127.png,email,scan,subject,False,Legal notice - breach of contract REF-88472,Legal notice - breach of contract REF - 88472
+email/scanned_image/email_scan_0127.png,email,scan,attachments,False,quotation.pdf,quotation. pdf
+email/scanned_image/email_scan_0129.png,email,scan,attachments,False,quotation.pdf,quotation. pdf
+email/scanned_image/email_scan_0131.png,email,scan,from,False,Pooja Verma,sd Pooja Verma <pooja.verma@skyline.in>
+email/scanned_image/email_scan_0131.png,email,scan,to,False,Suresh Khan,
+email/scanned_image/email_scan_0131.png,email,scan,date,False,22/07/2024,
+email/scanned_image/email_scan_0131.png,email,scan,priority,False,Low,Normal
+email/scanned_image/email_scan_0131.png,email,scan,attachments,False,proposal.pdf,None
+email/scanned_image/email_scan_0133.png,email,scan,attachments,False,screenshot.png,screenshot .png

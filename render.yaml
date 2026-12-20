@@ -1,0 +1,28 @@
+# Render Blueprint (New > Blueprint). One web service: React + API from the same origin.
+services:
+  - type: web
+    name: lexora
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free              # persistent disks need a paid instance
+    numInstances: 1            # SQLite: one instance only (move to PostgreSQL to scale out)
+    healthCheckPath: /api/health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: FRONTEND_URL
+        value: https://lexora-b13n.onrender.com
+      - key: CORS_ORIGINS
+        value: https://lexora-b13n.onrender.com
+      - key: BOOTSTRAP_ADMIN_EMAIL
+        sync: false
+      - key: BOOTSTRAP_ADMIN_PASSWORD
+        sync: false
+      - key: BREVO_API_KEY       # e-mail over HTTPS: Render's free plan blocks SMTP ports
+        sync: false
+      - key: EMAIL_FROM_ADDRESS
+        value: lexora.workflow@gmail.com

@@ -1,0 +1,15 @@
+{
+  "lemmatizer": "simple",
+  "augment": 2,
+  "min_vocab_coverage": 0.4,
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.9,
+    "sublinear_tf": true,
+    "max_features": 30000
+  }
+}

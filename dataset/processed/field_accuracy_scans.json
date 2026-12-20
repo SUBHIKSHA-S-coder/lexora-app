@@ -1,0 +1,231 @@
+{
+  "documents": 665,
+  "formats": [
+    "scan"
+  ],
+  "by_type": {
+    "invoice": {
+      "fields": {
+        "invoice_no": {
+          "scan": 0.9398,
+          "all": 0.9398
+        },
+        "invoice_date": {
+          "scan": 0.9699,
+          "all": 0.9699
+        },
+        "due_date": {
+          "scan": 0.985,
+          "all": 0.985
+        },
+        "vendor": {
+          "scan": 0.8797,
+          "all": 0.8797
+        },
+        "vendor_gstin": {
+          "scan": 0.8797,
+          "all": 0.8797
+        },
+        "po_number": {
+          "scan": 0.9774,
+          "all": 0.9774
+        },
+        "subtotal": {
+          "scan": 0.9925,
+          "all": 0.9925
+        },
+        "tax": {
+          "scan": 0.9774,
+          "all": 0.9774
+        },
+        "grand_total": {
+          "scan": 0.985,
+          "all": 0.985
+        }
+      },
+      "decision_fields": 0.9667,
+      "all_fields": 0.9541
+    },
+    "contract": {
+      "fields": {
+        "contract_no": {
+          "scan": 0.985,
+          "all": 0.985
+        },
+        "agreement_type": {
+          "scan": 0.9549,
+          "all": 0.9549
+        },
+        "effective_date": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "end_date": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "party_a": {
+          "scan": 0.9173,
+          "all": 0.9173
+        },
+        "party_b": {
+          "scan": 0.9248,
+          "all": 0.9248
+        },
+        "term_months": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "notice_days": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "value": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "payment_frequency": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "annualised_value": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "liability": {
+          "scan": 0.9474,
+          "all": 0.9474
+        },
+        "signed_by_both": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "jurisdiction": {
+          "scan": 0.9173,
+          "all": 0.9173
+        }
+      },
+      "decision_fields": 0.9925,
+      "all_fields": 0.9748
+    },
+    "leave": {
+      "fields": {
+        "application_no": {
+          "scan": 0.9624,
+          "all": 0.9624
+        },
+        "employee_name": {
+          "scan": 0.9323,
+          "all": 0.9323
+        },
+        "employee_id": {
+          "scan": 0.9474,
+          "all": 0.9474
+        },
+        "leave_type": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "from_date": {
+          "scan": 0.9925,
+          "all": 0.9925
+        },
+        "to_date": {
+          "scan": 0.9624,
+          "all": 0.9624
+        },
+        "num_days": {
+          "scan": 0.985,
+          "all": 0.985
+        },
+        "leave_balance": {
+          "scan": 0.9098,
+          "all": 0.9098
+        },
+        "applied_on": {
+          "scan": 0.9774,
+          "all": 0.9774
+        },
+        "medical_certificate": {
+          "scan": 1.0,
+          "all": 1.0
+        }
+      },
+      "decision_fields": 0.9753,
+      "all_fields": 0.9669
+    },
+    "report": {
+      "fields": {
+        "report_no": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "report_type": {
+          "scan": 1.0,
+          "all": 1.0
+        },
+        "period": {
+          "scan": 0.8421,
+          "all": 0.8421
+        },
+        "department": {
+          "scan": 0.8271,
+          "all": 0.8271
+        },
+        "prepared_by": {
+          "scan": 0.9323,
+          "all": 0.9323
+        },
+        "reviewed_by": {
+          "scan": 0.9474,
+          "all": 0.9474
+        },
+        "severity": {
+          "scan": 1.0,
+          "all": 1.0
+        }
+      },
+      "decision_fields": 0.9825,
+      "all_fields": 0.9356
+    },
+    "email": {
+      "fields": {
+        "message_id": {
+          "scan": 0.9173,
+          "all": 0.9173
+        },
+        "email_category": {
+          "scan": 0.9925,
+          "all": 0.9925
+        },
+        "from": {
+          "scan": 0.782,
+          "all": 0.782
+        },
+        "to": {
+          "scan": 0.7744,
+          "all": 0.7744
+        },
+        "subject": {
+          "scan": 0.8271,
+          "all": 0.8271
+        },
+        "date": {
+          "scan": 0.8797,
+          "all": 0.8797
+        },
+        "priority": {
+          "scan": 0.8271,
+          "all": 0.8271
+        },
+        "attachments": {
+          "scan": 0.7218,
+          "all": 0.7218
+        }
+      },
+      "decision_fields": 0.9925,
+      "all_fields": 0.8402
+    }
+  },
+  "decision_fields_overall": 0.9792
+}

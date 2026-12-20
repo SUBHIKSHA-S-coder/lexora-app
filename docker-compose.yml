@@ -1,0 +1,25 @@
+# Local production-like run:   docker compose up --build        -> http://localhost:8000
+# PostgreSQL instead of SQLite: docker compose --profile postgres up --build
+services:
+  lexora:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      ENVIRONMENT: staging            # production also requires HTTPS cookies
+      COOKIE_SECURE: "false"          # plain http on localhost only
+      JWT_SECRET: ${JWT_SECRET:-local-compose-secret-change-me-0123456789abcdef}
+      BOOTSTRAP_ADMIN_EMAIL: ${BOOTSTRAP_ADMIN_EMAIL:-}
+      BOOTSTRAP_ADMIN_PASSWORD: ${BOOTSTRAP_ADMIN_PASSWORD:-}
+      FRONTEND_URL: http://localhost:8000
+      CORS_ORIGINS: http://localhost:8000
+      # with --profile postgres: DATABASE_URL=postgresql+psycopg://lexora:lexora@postgres:5432/lexora
+      DATABASE_URL: ${DATABASE_URL:-}
+    volumes: ["lexora-data:/var/data"]
+  postgres:
+    profiles: ["postgres"]
+    image: postgres:16-alpine
+    environment: {POSTGRES_USER: lexora, POSTGRES_PASSWORD: lexora, POSTGRES_DB: lexora}
+    volumes: ["pg-data:/var/lib/postgresql/data"]
+volumes:
+  lexora-data:
+  pg-data:

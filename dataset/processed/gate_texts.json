@@ -1,0 +1,562 @@
+[
+ {
+  "file": "handmade/inv_gt_traders.docx",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "APPROVE",
+  "text": "GT TRADERS & SUPPLIERS\nNo. 14, Mettupalayam Road, Coimbatore 641043   Ph: 0422-2451198\nGSTIN/UIN: 33AAFCG2231K1ZB\nTAX INVOICE\nInvoice #: GT/2025-26/0147            Dated: 03-Mar-2025\nBuyer's Order No.: PO-88213           Payment due: 02-Apr-2025\nBuyer: Sri Lakshmi Engineering Works, Avinashi Road, Coimbatore\nSl  Description of Goods            HSN    Qty   Rate      Amount\n1   MS Angle 50x50x5                7216   50    450.00    22,500.00\n2   GI Sheet 18G                    7210   20    1,000.00  20,000.00\nTaxable Value                                              42,500.00\nCGST 9%                                                    3,825.00\nSGST 9%                                                    3,825.00\nTotal Invoice Value                                        50,150.00\nAmount in words: Fifty Thousand One Hundred Fifty Only\nfor GT TRADERS & SUPPLIERS   Authorised Signatory\n"
+ },
+ {
+  "file": "handmade/inv_cash_bill_photo.jpg",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "ESCALATE",
+  "text": "SRI MURUGAN HARDWARES\nGandhi Bazaar, Salem\nCASH BILL Bill No: 2231\nDate: 14/02/2025\nItem qty Rate Amt\npvc pipe 1 inch 10 120 1200\nElbow joint 20 18 360\nSolvent cement 2 390 780\nTotal : 2340\nThank you. Visit again.\n"
+ },
+ {
+  "file": "handmade/inv_total_mismatch.pdf",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "REJECT",
+  "text": "TAX INVOICE\nInvoice No: INV-2025-55102\nInvoice Date: 11/01/2025\nDue Date: 10/02/2025\nPO Number: PO-77140\nSeller: Bluepeak Electricals Pvt Ltd\nSeller GSTIN: 33AABCB9921M1Z3\nBill To: TechCorp India Pvt Ltd\nDescription: Copper cable 4 sq mm (25 coils)\nSub Total  Rs. 1,20,000.00\nCGST @ 9%  Rs. 10,800.00\nSGST @ 9%  Rs. 10,800.00\nGrand Total  Rs. 1,51,600.00\nAuthorised Signatory\n"
+ },
+ {
+  "file": "handmade/inv_high_value_photo.jpg",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "ESCALATE",
+  "text": "TAX INVOICE\n\nInvoice No: INV-2025-6031 1\n\nInvoice Date: 18/02/2025\n\nDue Date: 20/03/2025\n\nPO Number: PO-90512\n\nSeller: Infinite Computers & Peripherals\nSeller GSTIN: 29AAGCI7712Q1ZK\nItem: Dell Latitude 5440 laptops x 10\nSub Total Rs. 6,31,355.93\n\nIGST @ 18% Rs. 1,13,644.07\n\nGrand Total Rs. 7,45,000.00\n\nBank: HDFC Bank, Indiranagar\n"
+ },
+ {
+  "file": "handmade/inv_due_before_date.docx",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "REJECT",
+  "text": "INVOICE\nInvoice No: INV-2025-58820\nInvoice Date: 25/02/2025\nDue Date: 15/02/2025\nPO Number: PO-60217\nSeller: Kaveri Office Solutions\nSeller GSTIN: 33AAKFK4410P1Z9\nBill To: TechCorp India Pvt Ltd\nPrinter toner HP 88A x 12\nSub Total  Rs. 36,000.00\nCGST @ 9%  Rs. 3,240.00\nSGST @ 9%  Rs. 3,240.00\nGrand Total  Rs. 42,480.00\n"
+ },
+ {
+  "file": "handmade/inv_amount_payable.pdf",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "APPROVE",
+  "text": "NORTHWIND STATIONERY CO.\nTax Invoice\nInvoice No: INV-2025-50419\nInvoice Date: 04/03/2025\nDue Date: 03/04/2025\nPO Number: PO-55210\nSeller GSTIN: 33AACCN5521H1ZQ\nBill To: TechCorp India Pvt Ltd, Chennai\nA4 paper reams (75 GSM) x 100, Box files x 40\nSub Total  Rs. 31,000.00\nCGST @ 9%  Rs. 2,790.00\nSGST @ 9%  Rs. 2,790.00\nAmount Payable  Rs. 36,580.00\nE&OE. Subject to Chennai jurisdiction.\n"
+ },
+ {
+  "file": "handmade/inv_igst_scan.png",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "APPROVE",
+  "text": "TAX INVOICE\n\nInvoice No: INV-2025-51870\nInvoice Date: 07/03/2025\nDue Date: 06/04/2025\n\nPO Number: PO-61902\n\nSeller: Vertex Networks LLP\nSeller GSTIN: 27AAKFV3390B121\nBill To: TechCorp India Pvt Ltd\nCisco 24-port switch x 2\n\nSub Total Rs. 84,000.00\nIGST @ 18% Rs. 15,120.00\nGrand Total Rs. 99,120.00\nAuthorised Signatory\n"
+ },
+ {
+  "file": "handmade/inv_no_po.docx",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "ESCALATE",
+  "text": "TAX INVOICE\nInvoice No: INV-2025-53311\nInvoice Date: 21/02/2025\nDue Date: 23/03/2025\nPO Number: -\nSeller: Coastal Caterers\nSeller GSTIN: 33AAJFC8812D1Z6\nBill To: TechCorp India Pvt Ltd\nLunch for training programme, 60 persons x 2 days\nSub Total  Rs. 48,000.00\nCGST @ 2.5%  Rs. 1,200.00\nSGST @ 2.5%  Rs. 1,200.00\nGrand Total  Rs. 50,400.00\n"
+ },
+ {
+  "file": "handmade/inv_crumpled_photo.jpg",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "APPROVE",
+  "text": "TAX INVOICE\nInvoice No: INV-2025-50977\nInvoice Date: 12/03/2025\nDue Date: 11/04/2025\nPO Number: PO-63380\nSeller: Prime Packaging Industries\nSeller GSTIN: 33AAHFP2290K1ZE\nBill To: TechCorp India Pvt Ltd\nCorrugated boxes 5-ply x 2000\nSub Total Rs. 72,000.00\nCGST @ 6% Rs. 4,320.00\nSGST @ 6% Rs. 4,320.00\nGrand Total Rs. 80,640.00\n"
+ },
+ {
+  "file": "handmade/inv_typos.pdf",
+  "source": "handmade",
+  "doc_type": "invoice",
+  "expected_decision": "APPROVE",
+  "text": "TAX INVOCE\nInvoce No: INV-2025-52640\nInvoice Dt: 28/02/2025\nDue Date: 30/03/2025\nPO Number: PO-58824\nSeller: Raja Electrical Contractors\nSeller GSTIN: 33AAPFR6619L1Z2\nBill To: Techcorp india pvt ltd\nRewiring work - 2nd floor (labour + material)\nSub Total  Rs. 64,000.00\nCGST @ 9%  Rs. 5,760.00\nSGST @ 9%  Rs. 5,760.00\nGrand Totl  Rs. 75,520.00\n"
+ },
+ {
+  "file": "handmade/con_services_ok.pdf",
+  "source": "handmade",
+  "doc_type": "contract",
+  "expected_decision": "APPROVE",
+  "text": "SERVICE AGREEMENT\nAgreement No: CON-5101\nThis Service Agreement is made on 01/03/2025 between TechCorp India Pvt Ltd (\"Client\") and\nSunrise Facility Services Pvt Ltd (\"Service Provider\").\nEffective Date: 01/04/2025\nEnd Date: 31/03/2027\nTerm: 24 months\nContract Value: Rs. 18,00,000 per year\nScope: housekeeping and pantry services at the Chennai office.\nLiability: limited to the fees paid in the preceding 12 months.\nTermination: either party may terminate with 60 days written notice.\nGoverning law: India; courts at Chennai.\nSigned for the Client: R. Venkatesh, Director        Date: 01/03/2025\nSigned for the Service Provider: Meera Nair, CEO     Date: 01/03/2025\n"
+ },
+ {
+  "file": "handmade/con_nda_unsigned.docx",
+  "source": "handmade",
+  "doc_type": "contract",
+  "expected_decision": "REJECT",
+  "text": "NON-DISCLOSURE AGREEMENT\nAgreement No: CON-5102\nBetween TechCorp India Pvt Ltd and Quantix Analytics LLP.\nEffective Date: 15/03/2025\nEnd Date: 14/03/2027\nTerm: 24 months\nContract Value: Rs. 0 per year\nPurpose: evaluation of a data analytics partnership.\nLiability: limited to direct damages.\nTermination: 30 days written notice by either party.\nSigned for TechCorp India Pvt Ltd: Anand Raghavan, CFO   Date: 15/03/2025\nSigned for Quantix Analytics LLP: ____________________   Date: ________\n"
+ },
+ {
+  "file": "handmade/con_lease_scan.png",
+  "source": "handmade",
+  "doc_type": "contract",
+  "expected_decision": "ESCALATE",
+  "text": "LEASE AGREEMENT\nAgreement No: CON-5103\nLessor: Green Park Properties Lessee: TechCorp India Pyt Ltd\nPremises: 4,200 Sq ft, 3rd floor, Olympia Tech Park, Guindy\nEffective Date: 01/05/2025\nEnd Date: 30/04/2030\nTerm: 60 months\nContract Value: Rs. 21,60,000 per year\nLiability: limited to the security deposit.\nTermination: 6 months notice after lock-in of 24 months.\nSigned for the Lessor: K. Balaji Signed for the Lessee: R. Venkatesh\n"
+ },
+ {
+  "file": "handmade/con_consulting_high.docx",
+  "source": "handmade",
+  "doc_type": "contract",
+  "expected_decision": "ESCALATE",
+  "text": "CONSULTING AGREEMENT\nAgreement No: CON-5104\nTechCorp India Pvt Ltd engages Arvind & Co. Management Consultants.\nEffective Date: 01/04/2025\nEnd Date: 31/03/2026\nTerm: 12 months\nContract Value: Rs. 40,00,000 per year\nDeliverables: ERP selection and implementation oversight.\nLiability: limited to 100% of the contract value.\nTermination: 45 days written notice.\nSigned for TechCorp: R. Venkatesh     Signed for the Consultant: Arvind Kumar\n"
+ },
+ {
+  "file": "handmade/con_unlimited.pdf",
+  "source": "handmade",
+  "doc_type": "contract",
+  "expected_decision": "ESCALATE",
+  "text": "SOFTWARE LICENSE AGREEMENT\nAgreement No: CON-5105\nLicensor: CloudLedger Software Pvt Ltd   Licensee: TechCorp India Pvt Ltd\nEffective Date: 01/04/2025\nEnd Date: 31/03/2026\nTerm: 12 months\nContract Value: Rs. 9,60,000 per year\nLiability: The Licensee's liability under this agreement shall be unlimited.\nTermination: 30 days notice.\nSigned for the Licensor: Deepa Menon    Signed for the Licensee: Anand Raghavan\n"
+ },
+ {
+  "file": "handmade/con_dates_wrong_photo.jpg",
+  "source": "handmade",
+  "doc_type": "contract",
+  "expected_decision": "REJECT",
+  "text": "MAINTENANCE AGREEMENT\nAgreement No: CON-5106\n\nBetween TechCorp India Pvt Ltd and CoolAir HVAC Services.\nEffective Date: 01/06/2025\n\nEnd Date: 31/05/2025\n\nTerm: 12 months\n\nContract Value: Rs. 3,60,000 per year\n\nScope: quarterly servicing of 14 split AC units.\n\nLiability: limited to the annual fee.\n\nTermination: 30 days written notice.\n\nSigned for TechCorp: S. Priya Signed for CoolAir: Mohammed Irfan\n"
+ },
+ {
+  "file": "handmade/con_no_termination.docx",
+  "source": "handmade",
+  "doc_type": "contract",
+  "expected_decision": "ESCALATE",
+  "text": "VENDOR AGREEMENT\nAgreement No: CON-5107\nTechCorp India Pvt Ltd and Bharat Logistics Pvt Ltd agree as follows.\nEffective Date: 01/04/2025\nEnd Date: 31/03/2027\nTerm: 24 months\nContract Value: Rs. 12,00,000 per year\nServices: inbound freight from Chennai port to the Sriperumbudur warehouse.\nLiability: limited to the value of goods in transit.\nPayment: within 30 days of invoice.\nSigned for TechCorp: R. Venkatesh     Signed for Bharat Logistics: P. Senthil\n"
+ },
+ {
+  "file": "handmade/eml_legal_fwd.docx",
+  "source": "handmade",
+  "doc_type": "email",
+  "expected_decision": "ESCALATE",
+  "text": "---------- Forwarded message ---------\nFrom: Reception <reception@techcorp.in>\nDate: Mon, 10 Mar 2025 at 11:02\nSubject: Fwd: LEGAL NOTICE - non-payment of dues\nTo: Legal Team <legal@techcorp.in>\n\nPls see below, received by courier and email.\n\nFrom: S. Ramanathan, Advocate <ramanathan.adv@gmail.com>\nSubject: LEGAL NOTICE - non-payment of dues\nUnder instructions from my client Bluepeak Electricals Pvt Ltd, this legal notice is issued to you for\nnon-payment of Rs. 4,82,000 against invoices dated November 2024. You are called upon to pay the said\namount within 15 days, failing which my client will initiate legal proceedings at your risk and cost.\n"
+ },
+ {
+  "file": "handmade/eml_complaint.pdf",
+  "source": "handmade",
+  "doc_type": "email",
+  "expected_decision": "ESCALATE",
+  "text": "From: Karthik Subramanian <karthik.s@yahoo.co.in>\nTo: support@techcorp.in\nSubject: Very disappointed - order #44812 still not delivered\nDate: 06 Mar 2025\nHello,\nThis is my THIRD email. I placed order #44812 on 12 Feb and paid in full. Nobody has called me back and\nthe tracking page shows nothing. I want a refund or delivery by this week, otherwise I will raise a\ncomplaint with the consumer forum. Very poor service.\nKarthik\n"
+ },
+ {
+  "file": "handmade/eml_approval_screenshot.png",
+  "source": "handmade",
+  "doc_type": "email",
+  "expected_decision": "ESCALATE",
+  "text": "From: Divya Raman <divya.r@techcorp.in>\n\nTo: Anand Raghavan <anand.r@techcorp.in>\n\nSubject: Approval needed: Q2 marketing budget\n\nDate: 04 Mar 2025\n\nHi Anand,\n\nRequesting your approval for the Q2 digital marketing budget of Rs. 6,50,000 (breakup attach\nWe need sign-off by Friday to book the campaign slots.\n\nPlease approve or let me know if you need changes.\n\nThanks, Divya\n"
+ },
+ {
+  "file": "handmade/eml_it_password.docx",
+  "source": "handmade",
+  "doc_type": "email",
+  "expected_decision": "ROUTE",
+  "text": "From: Ganesh M <ganesh.m@techcorp.in>\nTo: IT Helpdesk <it.helpdesk@techcorp.in>\nSubject: Laptop not connecting to VPN + password reset\nDate: 05 Mar 2025\n\nHi team,\nmy VPN is not connecting from home since morning, error 809. Also my email password has expired and\nthe reset link is not working. Can someone help? Laptop asset tag TC-LT-2291.\nThanks\nGanesh\n"
+ },
+ {
+  "file": "handmade/eml_vendor_quote.pdf",
+  "source": "handmade",
+  "doc_type": "email",
+  "expected_decision": "ROUTE",
+  "text": "From: Sales <sales@primepackaging.in>\nTo: Purchase <purchase@techcorp.in>\nSubject: Quotation for corrugated boxes - revised rates\nDate: 03 Mar 2025\nDear Sir/Madam,\nAs discussed, please find our revised quotation for 5-ply corrugated boxes: Rs. 36 per box for orders\nabove 2,000 units, delivery within 7 working days, GST extra. Rates are valid till 31 March 2025.\nKindly share the purchase order to proceed.\nRegards, Sales Team, Prime Packaging Industries\n"
+ },
+ {
+  "file": "handmade/eml_office_closed.docx",
+  "source": "handmade",
+  "doc_type": "email",
+  "expected_decision": "ARCHIVE",
+  "text": "From: Admin <admin@techcorp.in>\nTo: All Staff <all@techcorp.in>\nSubject: Office closed on Friday for Pongal\nDate: 10 Jan 2025\n\nDear all,\nThe Chennai office will remain closed on Friday, 14 January for Pongal. Security staff will be on duty.\nWishing you and your families a happy Pongal!\nAdmin Team\n"
+ },
+ {
+  "file": "handmade/eml_payment_photo.jpg",
+  "source": "handmade",
+  "doc_type": "email",
+  "expected_decision": "ROUTE",
+  "text": "From: Accounts saccounts@gtTraders.in>\n\nTo: Accounts Payable <ap@techcorp.in>\n\nSubject: Payment reminder - invoice GT/2025-26/0147\n\nDate: 06 Apr 2025\n\nDear Sir,\n\nThis is a gentle reminder that payment for our invoice GT/2025-26/0147 dated 03-Mar-2025\nRs. 50,150 is due. Kindly arrange the Payment and share the UTR number once transferred\nRegards, Accounts, GT Traders & Suppliers\n"
+ },
+ {
+  "file": "handmade/eml_tanglish_info.docx",
+  "source": "handmade",
+  "doc_type": "email",
+  "expected_decision": "ARCHIVE",
+  "text": "From: Vignesh K <vignesh.k@techcorp.in>\nTo: Design Team <design@techcorp.in>\nSubject: tomorrow team lunch :)\nDate: 20 Mar 2025\n\nHi all,\nnaalaiku team lunch at Saravana Bhavan, 1 pm. Ellarum vandhudunga, bill company pays.\nJust FYI, no action needed.\nVignesh\n"
+ },
+ {
+  "file": "handmade/lv_letter_casual.docx",
+  "source": "handmade",
+  "doc_type": "leave",
+  "expected_decision": "APPROVE",
+  "text": "To\nThe Manager, Finance Department\nTechCorp India Pvt Ltd\n\nDate: 05/03/2025\nSubject: Request for casual leave\n\nRespected Sir,\nI request you to kindly grant me Casual Leave for 2 days from 10/03/2025 to 11/03/2025 to attend my\ncousin's wedding at Madurai. My casual leave balance is 6 days.\nEmployee Name: Lakshmi Narayanan   Employee ID: EMP2211\nThanking you,\nYours faithfully,\nLakshmi Narayanan\n"
+ },
+ {
+  "file": "handmade/lv_sick_no_cert_photo.jpg",
+  "source": "handmade",
+  "doc_type": "leave",
+  "expected_decision": "ESCALATE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-71102\nEmployee Name: Ravi Shankar\nEmployee ID: EMP1872\nDepartment: Operations\n\nDate of Application: 03/03/2025\nLeave Type: Sick Leave\n\nFrom Date: 03/03/2025\n\nTo Date: 06/03/2025\n\nNumber of Days: 4\n\nReason: viral fever\n\nMedical Certificate Attached: No\nLeave Balance: Sick Leave 7\n"
+ },
+ {
+  "file": "handmade/lv_earned_long.pdf",
+  "source": "handmade",
+  "doc_type": "leave",
+  "expected_decision": "ESCALATE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-71103\nEmployee Name: Fathima Begum\nEmployee ID: EMP1650\nDepartment: HR\nDate of Application: 01/03/2025\nLeave Type: Earned Leave\nFrom Date: 17/03/2025\nTo Date: 28/03/2025\nNumber of Days: 12\nReason: family trip to Kashmir\nLeave Balance: Earned Leave 21\n"
+ },
+ {
+  "file": "handmade/lv_whatsapp_style.png",
+  "source": "handmade",
+  "doc_type": "leave",
+  "expected_decision": "REJECT",
+  "text": "LEAVE REQUEST\nApplication No: LV-71104\nEmployee Name: Arjun P\nEmployee ID: EMP2390\nDate of Application: 07/03/2025\nLeave Type: Casual Leave\nFrom Date: 12/03/2025\nTo Date: 14/03/2025\nNumber of Days: 3\nReason: hometown function, amma asked me to come\nLeave Balance: Casual Leave |\npls approve sir\n"
+ },
+ {
+  "file": "handmade/lv_maternity.docx",
+  "source": "handmade",
+  "doc_type": "leave",
+  "expected_decision": "ESCALATE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-71105\nEmployee Name: Sangeetha R\nEmployee ID: EMP1433\nDepartment: Sales\nDate of Application: 20/02/2025\nLeave Type: Maternity Leave\nFrom Date: 10/03/2025\nTo Date: 05/09/2025\nNumber of Days: 180\nReason: maternity\nMedical Certificate Attached: Yes\n"
+ },
+ {
+  "file": "handmade/lv_one_day.pdf",
+  "source": "handmade",
+  "doc_type": "leave",
+  "expected_decision": "APPROVE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-71106\nEmployee Name: Harish Kumar\nEmployee ID: EMP2015\nDepartment: IT\nDate of Application: 06/03/2025\nLeave Type: Casual Leave\nFrom Date: 10/03/2025\nTo Date: 10/03/2025\nNumber of Days: 1\nReason: bank work\nLeave Balance: Casual Leave 5\n"
+ },
+ {
+  "file": "handmade/lv_backdated.docx",
+  "source": "handmade",
+  "doc_type": "leave",
+  "expected_decision": "ESCALATE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-71107\nEmployee Name: Deepak Raj\nEmployee ID: EMP1999\nDepartment: Operations\nDate of Application: 12/03/2025\nLeave Type: Casual Leave\nFrom Date: 05/03/2025\nTo Date: 06/03/2025\nNumber of Days: 2\nReason: personal - could not inform earlier\nLeave Balance: Casual Leave 4\n"
+ },
+ {
+  "file": "handmade/lv_comp_off_scan.png",
+  "source": "handmade",
+  "doc_type": "leave",
+  "expected_decision": "APPROVE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-71108\nEmployee Name: Nithya Sree\nEmployee ID: EMP2288\nDepartment: Finance\nDate of Application: 04/03/2025\nLeave Type: Compensatory Off\nFrom Date: 07/03/2025\nTo Date: 07/03/2025\nNumber of Days: 1\nReason: worked on Saturday 01/03 for audit closing\nLeave Balance: Compensatory Off 2\n"
+ },
+ {
+  "file": "handmade/rpt_sales_variance.pdf",
+  "source": "handmade",
+  "doc_type": "report",
+  "expected_decision": "ESCALATE",
+  "text": "MONTHLY SALES REPORT - FEBRUARY 2025\nReport No: RPT-91201\nPrepared by: Divya Raman    Reviewed by: Anand Raghavan\nRegion: Tamil Nadu & Kerala\nTarget: Rs. 1,20,00,000    Actual: Rs. 93,60,000\nVariance: -22.0%\nComments: two large orders slipped to March; distributor stock-out in Kochi.\nReviewer sign-off: Anand Raghavan, 05/03/2025\n"
+ },
+ {
+  "file": "handmade/rpt_project_ok.docx",
+  "source": "handmade",
+  "doc_type": "report",
+  "expected_decision": "APPROVE",
+  "text": "PROJECT STATUS REPORT\nReport No: RPT-91202\nProject: Warehouse Management System rollout\nPrepared by: Harish Kumar    Reviewed by: Meera Nair\nReporting period: February 2025\nOverall status: On track\nBudget variance: 3.5%\nMilestones completed: barcode scanners installed; pilot at Sriperumbudur live.\nRisks: none open\nReviewer sign-off: Meera Nair, 03/03/2025\n"
+ },
+ {
+  "file": "handmade/rpt_incident_critical.png",
+  "source": "handmade",
+  "doc_type": "report",
+  "expected_decision": "ESCALATE",
+  "text": "INCIDENT REPORT\nReport No: RPT-91203\nDate of incident: 02/03/2025\nLocation: Data centre, Guindy\nSeverity: Critical\nDescription: power failure for 47 minutes; UPS batteries did not hold; ERP and email unavail\nRoot cause: failed battery bank (last replaced 2019).\nPrepared by: Ganesh M Reviewed by: R. Venkatesh\nReviewer sign-off: R. Venkatesh, 03/03/2025\n"
+ },
+ {
+  "file": "handmade/rpt_hr_attrition.docx",
+  "source": "handmade",
+  "doc_type": "report",
+  "expected_decision": "ESCALATE",
+  "text": "HR MONTHLY REPORT - FEBRUARY 2025\nReport No: RPT-91204\nPrepared by: Fathima Begum    Reviewed by: Anand Raghavan\nHeadcount: 412   Joiners: 9   Leavers: 14\nAttrition (annualised): 24.0%\nOpen positions: 18\nNote: most exits from the customer support team after the shift change.\nReviewer sign-off: Anand Raghavan, 04/03/2025\n"
+ },
+ {
+  "file": "handmade/rpt_finance_no_signoff.pdf",
+  "source": "handmade",
+  "doc_type": "report",
+  "expected_decision": "REJECT",
+  "text": "FINANCIAL SUMMARY REPORT - Q3 FY2024-25\nReport No: RPT-91205\nPrepared by: Nithya Sree\nRevenue: Rs. 4,82,00,000   Expenses: Rs. 4,10,00,000   Net profit: Rs. 72,00,000\nBudget variance: 6.2%\nCash in bank: Rs. 1,14,00,000\nReviewer sign-off: ____________\n"
+ },
+ {
+  "file": "handmade/rpt_inventory_photo.jpg",
+  "source": "handmade",
+  "doc_type": "report",
+  "expected_decision": "ESCALATE",
+  "text": "INVENTORY REPORT - WEEK 10\nReport No: RPT-91206\nWarehouse: Sriperumbudur\nPrepared by: P. Senthil Reviewed by: Meera Nair\nItems below reorder level: 4\n- Corrugated boxes 5-ply (stock 180, reorder 500)\n- Stretch film rolls (stock 12, reorder 40)\n- Pallets (stock 30, reorder 60)\n- Packing tape (stock 45, reorder 100)\nReviewer sign-off: Meera Nair, 07/03/2025\n"
+ },
+ {
+  "file": "handmade/rpt_audit_ok.docx",
+  "source": "handmade",
+  "doc_type": "report",
+  "expected_decision": "APPROVE",
+  "text": "INTERNAL AUDIT REPORT\nReport No: RPT-91207\nArea: Accounts payable process, Q3\nPrepared by: Internal Audit Team    Reviewed by: Anand Raghavan\nAudit findings: 1\nObservation: two vendor invoices paid 3 days after the due date (no penalty charged).\nOverall rating: Satisfactory\nReviewer sign-off: Anand Raghavan, 06/03/2025\n"
+ },
+ {
+  "file": "holdout/h_inv_retail.pdf",
+  "source": "holdout",
+  "doc_type": "invoice",
+  "expected_decision": "APPROVE",
+  "text": "PRAKASH OFFICE AUTOMATION\n22/4 Nungambakkam High Road, Chennai 600034\nGSTIN : 33AAPFP6612C1ZM          State Code: 33\nTAX INVOICE                                   Original for Recipient\nInv. No.     : POA/1187/24-25        Inv. Date : 12.02.2025\nCustomer PO  : PO-50981              Due on    : 14.03.2025\nBilled to    : TechCorp India Pvt Ltd, Ambattur\nParticulars                     HSN     Qty    Rate       Value\nCanon IR2006 drum unit          8443    2      9,500.00   19,000.00\nToner cartridge NPG-59          8443    6      2,250.00   13,500.00\nTaxable Amt                                              32,500.00\nCGST 9%                                                   2,925.00\nSGST 9%                                                   2,925.00\nTotal Amount (Rs.)                                       38,350.00\nRupees Thirty Eight Thousand Three Hundred Fifty only\nAuthorised Signatory\n"
+ },
+ {
+  "file": "holdout/h_inv_service_photo.jpg",
+  "source": "holdout",
+  "doc_type": "invoice",
+  "expected_decision": "APPROVE",
+  "text": "TAX INVOICE (SERVICES)\nCloudNest Hosting Pvt Ltd, Hyderabad\nGSTIN: 36AAECC4471R1Z6\nInvoice Number: CNH-INV-30442\n\nInvoice Date: 01/03/2025\nDue Date: 15/03/2025\nYour PO: PO-61177\nCustomer: TechCorp India Pvt Ltd\nSAC 998315 - Managed hosting, March 2025\nSub Total Rs. 45,000.00\nIGST @ 18% Rs. 8,100.00\nInvoice Total Rs. 53,100.00\n"
+ },
+ {
+  "file": "holdout/h_inv_no_gstin.docx",
+  "source": "holdout",
+  "doc_type": "invoice",
+  "expected_decision": "ESCALATE",
+  "text": "INVOICE\nInvoice No: SV-2025-0091\nInvoice Date: 21/02/2025\nDue Date: 23/03/2025\nPO Number: PO-58830\nFrom: Selvam Electrical Works, Tiruppur\nTo: TechCorp India Pvt Ltd\nRewiring of stores block, labour and material\nSub Total  Rs. 40,000.00\nCGST @ 9%  Rs. 3,600.00\nSGST @ 9%  Rs. 3,600.00\nGrand Total  Rs. 47,200.00\nPlease pay by NEFT. Thank you for the business.\n"
+ },
+ {
+  "file": "holdout/h_inv_mismatch_scan.png",
+  "source": "holdout",
+  "doc_type": "invoice",
+  "expected_decision": "REJECT",
+  "text": "TAX INVOICE\n\nInvoice No: MK/INV/7781\n\nInvoice Date: 09/01/2025\n\nDue Date: 08/02/2025\n\nPO Number: PO-47702\n\nSeller: Mahalakshmi Packaging Industries\nSeller GSTIN: 33AAEFM2290K1Z4\nBill To: TechCorp India Pvt Ltd\nCorrugated boxes 5-ply x 2000\nSub Total Rs. 64,000.00\n\nCGST @ 6% Rs. 3,840.00\n\nSGST @ 6% Rs. 3,840.00\n\nGrand Total Rs. 75,280.00\n"
+ },
+ {
+  "file": "holdout/h_inv_over_limit.pdf",
+  "source": "holdout",
+  "doc_type": "invoice",
+  "expected_decision": "ESCALATE",
+  "text": "TAX INVOICE\nInvoice No: INV-RX-2025-0418\nInvoice Date: 26/02/2025\nDue Date: 28/03/2025\nPO Number: PO-63390\nSeller: Raxon Industrial Automation Pvt Ltd\nSeller GSTIN: 33AAHCR8817L1ZT\nBill To: TechCorp India Pvt Ltd, Sriperumbudur plant\nSiemens S7-1500 PLC with I/O modules, installation\nSub Total  Rs. 6,95,000.00\nCGST @ 9%  Rs. 62,550.00\nSGST @ 9%  Rs. 62,550.00\nGrand Total  Rs. 8,20,100.00\n"
+ },
+ {
+  "file": "holdout/h_inv_due_early.docx",
+  "source": "holdout",
+  "doc_type": "invoice",
+  "expected_decision": "REJECT",
+  "text": "TAX INVOICE\nInvoice No: GF-1142\nInvoice Date: 18/03/2025\nDue Date: 01/03/2025\nPO Number: PO-64021\nSeller: Green Fields Caterers\nSeller GSTIN: 33AAGFG7710D1Z2\nBill To: TechCorp India Pvt Ltd\nCanteen services, February 2025\nSub Total  Rs. 1,10,000.00\nCGST @ 2.5%  Rs. 2,750.00\nSGST @ 2.5%  Rs. 2,750.00\nGrand Total  Rs. 1,15,500.00\n"
+ },
+ {
+  "file": "holdout/h_inv_round_off.docx",
+  "source": "holdout",
+  "doc_type": "invoice",
+  "expected_decision": "APPROVE",
+  "text": "SHREE BALAJI STEELS\nGSTIN: 33ABHFS4419N1ZC\nTAX INVOICE\nInvoice No: SBS/24-25/2207      Invoice Date: 10/03/2025\nPO Number: PO-66104             Due Date: 09/04/2025\nBill To: TechCorp India Pvt Ltd\nMS flat 40x6 - 380 kg @ Rs. 62.50\nSub Total  Rs. 23,750.00\nCGST @ 9%  Rs. 2,137.50\nSGST @ 9%  Rs. 2,137.50\nRound off  Rs. 0.00\nGrand Total  Rs. 28,025.00\nfor SHREE BALAJI STEELS\n"
+ },
+ {
+  "file": "holdout/h_inv_no_po_photo.jpg",
+  "source": "holdout",
+  "doc_type": "invoice",
+  "expected_decision": "ESCALATE",
+  "text": "TAX INVOICE\n\nInvoice No: TT-88017\n\nInvoice Date: 04/03/2025\n\nDue Date: 03/04/2025\n\nSeller: Thendral Travels\n\nSeller GSTIN: 33AAKFT1182E127\nBill To: TechCorp India Pvt Ltd\nAirport transfers for visiting auditors, 4 trips\nSub Total Rs. 12,000.00\n\nCGST @ 2.5% Rs. 300.00\n\nSGST @ 2.5% Rs. 300.00\n\nGrand Total Rs. 12,600.00\n"
+ },
+ {
+  "file": "holdout/h_con_amc_ok.docx",
+  "source": "holdout",
+  "doc_type": "contract",
+  "expected_decision": "APPROVE",
+  "text": "ANNUAL MAINTENANCE CONTRACT\nAgreement No: AMC-2025-114\nThis Agreement is made on 01/04/2025 between TechCorp India Pvt Ltd (\"Client\") and\nCoolair HVAC Services (\"Contractor\").\nScope: quarterly servicing of 14 split AC units and breakdown support within 24 hours.\nStart Date: 01/04/2025          End Date: 31/03/2026\nTerm: 12 months\nContract Value: Rs. 3,60,000 per annum\nTermination: either party may terminate with 30 days written notice.\nLiability: limited to the fees paid in the preceding 12 months.\nSigned for the Client: S. Ramesh, Head - Admin\nSigned for the Contractor: K. Dinesh, Proprietor\n"
+ },
+ {
+  "file": "holdout/h_con_supply_scan.png",
+  "source": "holdout",
+  "doc_type": "contract",
+  "expected_decision": "APPROVE",
+  "text": "SUPPLY AGREEMENT\n\nAgreement No: SUP-2025-208\n\nParties: TechCorp India Pvt Ltd and Arasu Polymers\nEffective Date: 15/03/2025\n\nExpiry Date: 14/03/2027\n\nTerm: 24 months\n\nAnnual Value: Rs. 18,00,000\n\nTermination: 60 days notice by either party\nLiability: capped at the contract value\nSigned: TechCorp India Pvt Ltd - V. Shankar\nSigned: Arasu Polymers - M. Arasu\n"
+ },
+ {
+  "file": "holdout/h_con_long_term.pdf",
+  "source": "holdout",
+  "doc_type": "contract",
+  "expected_decision": "ESCALATE",
+  "text": "FACILITY LEASE AGREEMENT\nAgreement No: LSE-2025-031\nBetween TechCorp India Pvt Ltd (Lessee) and Sundaram Estates (Lessor)\nPremises: 6,000 sq ft warehouse, Oragadam\nStart Date: 01/05/2025       End Date: 30/04/2029\nTerm: 48 months\nMonthly rent: Rs. 1,20,000 (annual Rs. 14,40,000)\nTermination: 3 months notice after a lock-in of 12 months\nLiability: limited to three months rent\nSigned by Lessee: V. Shankar      Signed by Lessor: R. Sundaram\n"
+ },
+ {
+  "file": "holdout/h_con_unsigned_photo.jpg",
+  "source": "holdout",
+  "doc_type": "contract",
+  "expected_decision": "REJECT",
+  "text": "SERVICE AGREEMENT\nAgreement No: SRV-2025-077\nBetween TechCorp India Pvt Ltd and BrightClean Facility Services\nStart Date: 01/04/2025 End Date: 31/03/2026\nTerm: 12 months\nContract Value: Rs. 9,60,000 per annum\nTermination: 30 days notice\nLiability: limited to one month's fees\nSigned for TechCorp India Pvt Ltd: S. Ramesh\nSigned for BrightClean Facility Services:\n"
+ },
+ {
+  "file": "holdout/h_con_high_value.docx",
+  "source": "holdout",
+  "doc_type": "contract",
+  "expected_decision": "ESCALATE",
+  "text": "MASTER SERVICES AGREEMENT\nAgreement No: MSA-2025-012\nBetween TechCorp India Pvt Ltd and Quadrant Software Labs\nStart Date: 01/04/2025      End Date: 31/03/2027\nTerm: 24 months\nContract Value: Rs. 40,00,000 per annum\nTermination: 90 days notice by either party\nLiability: limited to fees paid in the last 12 months\nSigned: V. Shankar (TechCorp)      Signed: Neha Kapoor (Quadrant)\n"
+ },
+ {
+  "file": "holdout/h_con_unlimited.docx",
+  "source": "holdout",
+  "doc_type": "contract",
+  "expected_decision": "ESCALATE",
+  "text": "CONSULTANCY AGREEMENT\nAgreement No: CNS-2025-044\nBetween TechCorp India Pvt Ltd and Veritas Compliance Advisors\nStart Date: 10/03/2025       End Date: 09/09/2025\nTerm: 6 months\nFees: Rs. 6,00,000\nTermination: 15 days notice\nLiability: The Client's liability under this agreement shall be unlimited.\nSigned: S. Ramesh        Signed: P. Iyer\n"
+ },
+ {
+  "file": "holdout/h_con_end_before.pdf",
+  "source": "holdout",
+  "doc_type": "contract",
+  "expected_decision": "REJECT",
+  "text": "EQUIPMENT RENTAL AGREEMENT\nAgreement No: RNT-2025-019\nBetween TechCorp India Pvt Ltd and Hi-Lift Cranes\nStart Date: 01/06/2025       End Date: 31/05/2025\nTerm: 12 months\nContract Value: Rs. 4,80,000\nTermination: 30 days notice\nLiability: limited to the rental value\nSigned: V. Shankar        Signed: J. Fernandes\n"
+ },
+ {
+  "file": "holdout/h_con_no_exit.pdf",
+  "source": "holdout",
+  "doc_type": "contract",
+  "expected_decision": "ESCALATE",
+  "text": "SOFTWARE LICENCE AGREEMENT\nAgreement No: LIC-2025-063\nBetween TechCorp India Pvt Ltd and Ledgerly Technologies\nStart Date: 01/04/2025       End Date: 31/03/2026\nTerm: 12 months\nLicence Fee: Rs. 7,20,000 per annum (60 users)\nSupport: email and phone, 9am-6pm IST\nLiability: limited to the licence fee\nSigned: S. Ramesh        Signed: Arvind Menon\n"
+ },
+ {
+  "file": "holdout/h_eml_legal.pdf",
+  "source": "holdout",
+  "doc_type": "email",
+  "expected_decision": "ESCALATE",
+  "text": "From: Adv. K. Sivakumar <ksivakumar.law@gmail.com>\nTo: legal@techcorp.in\nDate: 03 Mar 2025, 11:42\nSubject: Legal notice on behalf of my client M/s Annai Transports\nSir,\nUnder instructions from my client, I hereby serve this legal notice for non-payment of\nRs. 3,40,000 towards freight bills. If the amount is not settled within 15 days, my client will\ninitiate legal proceedings before the competent court without further notice.\nAdv. K. Sivakumar\n"
+ },
+ {
+  "file": "holdout/h_eml_complaint_photo.jpg",
+  "source": "holdout",
+  "doc_type": "email",
+  "expected_decision": "ESCALATE",
+  "text": "From: Rekha Venkat <rekha.v@sunrisenospitals.in>\nTo: support@techcorp.in\nSubject: Very poor service - third complaint this month\n\nHello,\n\nThis is the third time our order has been delivered damaged. Two cartons of the shipment\nwere crushed and the replacement promised last week never came. We are extremely unha\nwith the service and want an escalation to your manager today.\n\nRekha Venkat, Purchase Manager\n"
+ },
+ {
+  "file": "holdout/h_eml_need_approval.docx",
+  "source": "holdout",
+  "doc_type": "email",
+  "expected_decision": "ESCALATE",
+  "text": "From: Karthik S <karthik.s@techcorp.in>\nTo: anand.r@techcorp.in\nSubject: Need your approval - team offsite budget\n\nHi Anand,\nPlease approve the budget of Rs. 1,85,000 for the sales team offsite at Yercaud on 22-23 March.\nQuotes from two resorts attached. Kindly confirm by Friday so we can block the rooms.\nThanks,\nKarthik\n"
+ },
+ {
+  "file": "holdout/h_eml_it_laptop.docx",
+  "source": "holdout",
+  "doc_type": "email",
+  "expected_decision": "ROUTE",
+  "text": "From: Meena Raj <meena.raj@techcorp.in>\nTo: helpdesk@techcorp.in\nSubject: Laptop not booting after update\n\nHi team,\nMy laptop (asset TC-LT-0412) is stuck on the logo screen after last night's Windows update.\nI tried restarting three times. Can someone from IT please look at it? I am on the 2nd floor.\nRegards, Meena\n"
+ },
+ {
+  "file": "holdout/h_eml_invoice_query.pdf",
+  "source": "holdout",
+  "doc_type": "email",
+  "expected_decision": "ROUTE",
+  "text": "From: accounts@kaveritextiles.com\nTo: accounts.payable@techcorp.in\nSubject: Payment status of our invoice KT-2291\nDear Sir/Madam,\nKindly let us know the payment status of our invoice KT-2291 dated 05/02/2025 for Rs. 64,900.\nAs per terms the payment was due on 07/03/2025. Please share the UTR once processed.\nRegards, Accounts Team, Kaveri Textiles\n"
+ },
+ {
+  "file": "holdout/h_eml_newsletter.docx",
+  "source": "holdout",
+  "doc_type": "email",
+  "expected_decision": "ARCHIVE",
+  "text": "From: Internal Communications <comms@techcorp.in>\nTo: all-staff@techcorp.in\nSubject: TechCorp Monthly - March 2025\n\nHello everyone,\nIn this edition: our Sriperumbudur plant crossed 1 million units, welcome to the 12 new joiners,\nand photos from the Women's Day celebration. The cricket tournament registrations open next week.\nHappy reading!\n"
+ },
+ {
+  "file": "holdout/h_eml_holiday.png",
+  "source": "holdout",
+  "doc_type": "email",
+  "expected_decision": "ARCHIVE",
+  "text": "From: HR Team <hr@techcorp.in>\n\nTo: all-staff@techcorp.in\n\nSubject: Office holiday on 14 April - Tamil New Year\n\nDear all,\n\nPlease note the office will remain closed on Monday, 14 April 2025 for Tamil New Year.\nPlant shifts will follow the separate roster shared by the plant HR.\n\nWishing everyone a happy Puthandu!\n\nHR Team\n"
+ },
+ {
+  "file": "holdout/h_eml_hr_payslip.docx",
+  "source": "holdout",
+  "doc_type": "email",
+  "expected_decision": "ROUTE",
+  "text": "From: Sathish Kumar <sathish.k@techcorp.in>\nTo: hr@techcorp.in\nSubject: February payslip - PF deduction wrong\n\nHi HR,\nIn my February payslip the PF deduction is shown as Rs. 3,600 but my basic has not changed,\nso it should be Rs. 2,880. Can you please check and correct it in the next payroll?\nEmployee ID: EMP1764\nThanks, Sathish\n"
+ },
+ {
+  "file": "holdout/h_lv_form_ok.pdf",
+  "source": "holdout",
+  "doc_type": "leave",
+  "expected_decision": "APPROVE",
+  "text": "APPLICATION FOR LEAVE\nRef No: LV-82011\nName of Employee: Gowtham R          Emp Code: EMP2471\nDepartment: Production\nApplied on: 03/03/2025\nType of Leave: Casual Leave\nLeave Period: 06/03/2025 to 07/03/2025\nNo. of days: 2\nPurpose: house shifting\nAvailable Balance: Casual Leave 8\nSignature of Employee: Gowtham R\n"
+ },
+ {
+  "file": "holdout/h_lv_email_style.docx",
+  "source": "holdout",
+  "doc_type": "leave",
+  "expected_decision": "APPROVE",
+  "text": "From: Priyanka S <priyanka.s@techcorp.in>\nTo: manager.it@techcorp.in\nSubject: Sick leave today - 11/03/2025\n\nHi Sir,\nI am not feeling well (fever and cold) so I will not be able to come to office today.\nKindly grant me 1 day sick leave for 11/03/2025. I have 5 sick leaves remaining.\nEmployee ID: EMP2533\nThanks, Priyanka\n"
+ },
+ {
+  "file": "holdout/h_lv_over_balance.docx",
+  "source": "holdout",
+  "doc_type": "leave",
+  "expected_decision": "REJECT",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-82013\nEmployee Name: Mohan Das\nEmployee ID: EMP1820\nDepartment: Stores\nDate of Application: 05/03/2025\nLeave Type: Casual Leave\nFrom Date: 17/03/2025\nTo Date: 20/03/2025\nNumber of Days: 4\nReason: native place temple festival\nLeave Balance: Casual Leave 2\n"
+ },
+ {
+  "file": "holdout/h_lv_sick_long_photo.jpg",
+  "source": "holdout",
+  "doc_type": "leave",
+  "expected_decision": "ESCALATE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-82014\nEmployee Name: Swetha N\nEmployee ID: EMP2390\nLeave Type: Sick Leave\nDate of Application: 10/03/2025\nFrom Date: 10/03/2025\nTo Date: 14/03/2025\nNumber of Days: 5\nReason: chickenpox\nMedical Certificate Attached: No\nLeave Balance: Sick Leave 9\n"
+ },
+ {
+  "file": "holdout/h_lv_paternity.pdf",
+  "source": "holdout",
+  "doc_type": "leave",
+  "expected_decision": "ESCALATE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-82015\nEmployee Name: Aravind K\nEmployee ID: EMP1688\nDepartment: Quality\nDate of Application: 01/03/2025\nLeave Type: Paternity Leave\nFrom Date: 15/03/2025\nTo Date: 28/03/2025\nNumber of Days: 14\nReason: birth of child\n"
+ },
+ {
+  "file": "holdout/h_lv_long_el.png",
+  "source": "holdout",
+  "doc_type": "leave",
+  "expected_decision": "ESCALATE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-82016\nEmployee Name: Bhavani Shankar\nEmployee ID: EMP1302\nDepartment: Finance\n\nDate of Application: 20/02/2025\nLeave Type: Earned Leave\n\nFrom Date: 10/04/2025\n\nTo Date: 24/04/2025\n\nNumber of Days: 15\n\nReason: travel abroad to visit son\nLeave Balance: Earned Leave 26\n"
+ },
+ {
+  "file": "holdout/h_lv_backdated.docx",
+  "source": "holdout",
+  "doc_type": "leave",
+  "expected_decision": "ESCALATE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-82017\nEmployee Name: Kavin Raj\nEmployee ID: EMP2610\nDepartment: Logistics\nDate of Application: 20/03/2025\nLeave Type: Casual Leave\nFrom Date: 13/03/2025\nTo Date: 14/03/2025\nNumber of Days: 2\nReason: sudden family emergency at Trichy\nLeave Balance: Casual Leave 6\n"
+ },
+ {
+  "file": "holdout/h_lv_one_day_scan.png",
+  "source": "holdout",
+  "doc_type": "leave",
+  "expected_decision": "APPROVE",
+  "text": "LEAVE APPLICATION FORM\nApplication No: LV-82018\nEmployee Name: Janani v\nEmployee ID: EMP2702\nDepartment: Sales\n\nDate of Application: 07/03/2025\nLeave Type: Casual Leave\n\nFrom Date: 12/03/2025\n\nTo Date: 12/03/2025\n\nNumber of Days: 1\n\nReason: parent-teacher meeting\n\nLeave Balance: Casual Leave 3\n"
+ },
+ {
+  "file": "holdout/h_rpt_sales_ok.pdf",
+  "source": "holdout",
+  "doc_type": "report",
+  "expected_decision": "APPROVE",
+  "text": "REGIONAL SALES REVIEW - FEBRUARY 2025\nReport No: RPT-93101\nRegion: Karnataka\nPrepared by: Nikhil Rao\nTarget: Rs. 80,00,000     Achieved: Rs. 76,80,000\nVariance: -4.0%\nHighlights: two new distributors in Hubli; collections on time.\nApproved by: Anand Raghavan, 06/03/2025\n"
+ },
+ {
+  "file": "holdout/h_rpt_sales_bad.docx",
+  "source": "holdout",
+  "doc_type": "report",
+  "expected_decision": "ESCALATE",
+  "text": "MONTHLY SALES REPORT - FEBRUARY 2025\nReport No: RPT-93102\nRegion: Andhra Pradesh & Telangana\nPrepared by: Sravani K     Reviewed by: Anand Raghavan\nTarget: Rs. 1,00,00,000   Actual: Rs. 82,00,000\nVariance: -18.0%\nComments: dealer in Vijayawada stopped orders after a pricing dispute.\nReviewer sign-off: Anand Raghavan, 05/03/2025\n"
+ },
+ {
+  "file": "holdout/h_rpt_project_unsigned.docx",
+  "source": "holdout",
+  "doc_type": "report",
+  "expected_decision": "REJECT",
+  "text": "PROJECT STATUS REPORT\nReport No: RPT-93103\nProject: Plant 2 solar rooftop\nPrepared by: Vignesh T\nReporting period: February 2025\nOverall status: On track\nBudget variance: 2.0%\nReviewer sign-off: pending\n"
+ },
+ {
+  "file": "holdout/h_rpt_incident_low.pdf",
+  "source": "holdout",
+  "doc_type": "report",
+  "expected_decision": "APPROVE",
+  "text": "INCIDENT REPORT\nReport No: RPT-93104\nDate of incident: 27/02/2025\nLocation: Canteen, Block B\nSeverity: Low\nDescription: water leakage from a pantry tap; floor mopped, plumber fixed it the same day.\nPrepared by: Facilities desk     Reviewed by: S. Ramesh\nReviewer sign-off: S. Ramesh, 28/02/2025\n"
+ },
+ {
+  "file": "holdout/h_rpt_incident_high_photo.jpg",
+  "source": "holdout",
+  "doc_type": "report",
+  "expected_decision": "ESCALATE",
+  "text": "INCIDENT REPORT\nReport No: RPT-93105\nDate of incident: 08/03/2025\nLocation: Press shop, Line 3\nSeverity: High\nDescription: operator's hand caught in the guard of a 60-ton Press; first aid given, taken to hospital\nPrepared by: Safety Officer Reviewed by: Plant Head\nReviewer sign-off: R. Kannan, 08/03/2025\n"
+ },
+ {
+  "file": "holdout/h_rpt_attrition_ok.png",
+  "source": "holdout",
+  "doc_type": "report",
+  "expected_decision": "APPROVE",
+  "text": "HR MONTHLY REPORT - FEBRUARY 2025\nReport No: RPT-93106\n\nPrepared by: HR Analytics Reviewed by: Fathima Begum\nHeadcount: 418 Joiners: 12 Leavers: 4\n\nAttrition (annualised): 11.5%\n\nOpen positions: 9\nReviewer sign-off: Fathima Begum, 04/03/2025\n"
+ },
+ {
+  "file": "holdout/h_rpt_audit_many.docx",
+  "source": "holdout",
+  "doc_type": "report",
+  "expected_decision": "ESCALATE",
+  "text": "INTERNAL AUDIT REPORT\nReport No: RPT-93107\nArea: Stores and inventory, Q3\nPrepared by: Internal Audit Team     Reviewed by: Anand Raghavan\nAudit findings: 5\nObservations: stock register not updated daily; 3 GRNs without QC stamp; scrap sale without approval.\nOverall rating: Needs improvement\nReviewer sign-off: Anand Raghavan, 07/03/2025\n"
+ },
+ {
+  "file": "holdout/h_rpt_inventory_ok.pdf",
+  "source": "holdout",
+  "doc_type": "report",
+  "expected_decision": "APPROVE",
+  "text": "INVENTORY REPORT - WEEK 11\nReport No: RPT-93108\nWarehouse: Hosur\nPrepared by: M. Prabhu     Reviewed by: Meera Nair\nItems below reorder level: 1\n - Shrink wrap rolls  (stock 20, reorder 30)\nReviewer sign-off: Meera Nair, 14/03/2025\n"
+ }
+]

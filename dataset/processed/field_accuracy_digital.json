@@ -1,0 +1,280 @@
+{
+  "documents": 1335,
+  "formats": [
+    "docx",
+    "pdf"
+  ],
+  "by_type": {
+    "invoice": {
+      "fields": {
+        "invoice_no": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "invoice_date": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "due_date": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "vendor": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "vendor_gstin": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "po_number": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "subtotal": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "tax": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "grand_total": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        }
+      },
+      "decision_fields": 1.0,
+      "all_fields": 1.0
+    },
+    "contract": {
+      "fields": {
+        "contract_no": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "agreement_type": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "effective_date": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "end_date": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "party_a": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "party_b": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "term_months": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "notice_days": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "value": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "payment_frequency": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "annualised_value": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "liability": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "signed_by_both": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "jurisdiction": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        }
+      },
+      "decision_fields": 1.0,
+      "all_fields": 1.0
+    },
+    "leave": {
+      "fields": {
+        "application_no": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "employee_name": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "employee_id": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "leave_type": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "from_date": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "to_date": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "num_days": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "leave_balance": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "applied_on": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "medical_certificate": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        }
+      },
+      "decision_fields": 1.0,
+      "all_fields": 1.0
+    },
+    "report": {
+      "fields": {
+        "report_no": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "report_type": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "period": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "department": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "prepared_by": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "reviewed_by": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "severity": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        }
+      },
+      "decision_fields": 1.0,
+      "all_fields": 1.0
+    },
+    "email": {
+      "fields": {
+        "message_id": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "email_category": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "from": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "to": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "subject": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "date": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "priority": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        },
+        "attachments": {
+          "docx": 1.0,
+          "pdf": 1.0,
+          "all": 1.0
+        }
+      },
+      "decision_fields": 1.0,
+      "all_fields": 1.0
+    }
+  },
+  "decision_fields_overall": 1.0
+}

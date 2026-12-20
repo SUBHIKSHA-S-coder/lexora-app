@@ -1,0 +1,31 @@
+# backend/requirements.txt  (Python 3.12)
+# Exact versions: the set installed and tested together on Windows. To upgrade, change a pin, run pytest, commit.
+# web
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.34
+# database
+sqlalchemy==2.1.9
+alembic==1.20.1
+psycopg[binary]==3.3.9          # PostgreSQL driver (only used when DATABASE_URL points to PostgreSQL)
+# settings & validation
+pydantic==2.14.4
+pydantic-settings==2.16.3
+email-validator==2.4.0
+python-dotenv==1.2.4
+# security
+PyJWT==2.15.1
+pwdlib[argon2]==0.4.2
+# documents
+pymupdf==2.1
+python-docx==1.2.0
+pytesseract==0.3.13
+Pillow==13.0.0
+# NLP / ML
+spacy==3.8.18
+scikit-learn==1.9.1
+numpy==2.5.5
+joblib==1.6.0
+# tests
+pytest==9.2.0
+httpx==0.28.1

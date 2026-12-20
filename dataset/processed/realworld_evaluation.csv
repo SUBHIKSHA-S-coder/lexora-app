@@ -1,0 +1,81 @@
+file,doc_type,expected_decision,source,format,why,method,pred_type,confidence,pred_decision,risk,reasons,seconds,expected_lexora,correct
+handmade/inv_gt_traders.docx,invoice,APPROVE,handmade,docx,"valid GST invoice, different label wording",python-docx,invoice,0.858,APPROVE,6,All business rules passed,0.913,APPROVE,True
+handmade/inv_cash_bill_photo.jpg,invoice,ESCALATE,handmade,jpg,no GSTIN and no PO on a shop bill,Tesseract OCR,email,0.345,ESCALATE,50,Classifier is only 34% sure of the type - manual classification needed,1.44,ESCALATE,True
+handmade/inv_total_mismatch.pdf,invoice,REJECT,handmade,pdf,grand total does not equal subtotal + GST,PyMuPDF,invoice,0.956,REJECT,0,"Grand total Rs. 1,51,600 does not match subtotal + GST (Rs. 1,41,600)",0.005,REJECT,True
+handmade/inv_high_value_photo.jpg,invoice,ESCALATE,handmade,jpg,"total above the Rs 5,00,000 auto-approval limit",Tesseract OCR,invoice,0.966,ESCALATE,40,"Total Rs. 7,45,000 is above the auto-approval limit of Rs. 5,00,000",0.433,ESCALATE,True
+handmade/inv_due_before_date.docx,invoice,REJECT,handmade,docx,due date is before the invoice date,python-docx,invoice,0.929,REJECT,0,Due date is earlier than the invoice date,0.01,REJECT,True
+handmade/inv_amount_payable.pdf,invoice,APPROVE,handmade,pdf,"valid invoice, 'Amount Payable' wording",PyMuPDF,invoice,0.895,APPROVE,0,All business rules passed,0.005,APPROVE,True
+handmade/inv_igst_scan.png,invoice,APPROVE,handmade,png,"valid IGST invoice, crooked scan",Tesseract OCR,invoice,0.981,APPROVE,0,All business rules passed,0.469,APPROVE,True
+handmade/inv_no_po.docx,invoice,ESCALATE,handmade,docx,purchase order number missing,python-docx,invoice,0.954,ESCALATE,15,Purchase order number is missing,0.01,ESCALATE,True
+handmade/inv_crumpled_photo.jpg,invoice,APPROVE,handmade,jpg,valid invoice photographed at an angle,Tesseract OCR,invoice,0.951,APPROVE,0,All business rules passed,0.412,APPROVE,True
+handmade/inv_typos.pdf,invoice,APPROVE,handmade,pdf,valid invoice with spelling mistakes,PyMuPDF,invoice,0.794,ESCALATE,21,"Could not read: grand total, invoice date - a person must check",0.005,APPROVE,False
+handmade/con_services_ok.pdf,contract,APPROVE,handmade,pdf,"standard terms within policy, signed by both",PyMuPDF,contract,0.983,APPROVE,24,All business rules passed,0.007,APPROVE,True
+handmade/con_nda_unsigned.docx,contract,REJECT,handmade,docx,second party has not signed,python-docx,contract,0.97,REJECT,16,Contract is not signed by both parties,0.01,REJECT,True
+handmade/con_lease_scan.png,contract,ESCALATE,handmade,png,term of 60 months is above the 36-month limit,Tesseract OCR,contract,0.785,ESCALATE,39,Term of 60 months is longer than 36 months | Could not read: signatures - a person must check,1.225,ESCALATE,True
+handmade/con_consulting_high.docx,contract,ESCALATE,handmade,docx,"value above Rs 25,00,000 per year",python-docx,contract,0.911,ESCALATE,56,"Value Rs. 40,00,000 per year is above Rs. 25,00,000",0.006,ESCALATE,True
+handmade/con_unlimited.pdf,contract,ESCALATE,handmade,pdf,unlimited liability clause,PyMuPDF,contract,0.887,ESCALATE,56,Unlimited liability clause - legal review required,0.003,ESCALATE,True
+handmade/con_dates_wrong_photo.jpg,contract,REJECT,handmade,jpg,end date is before the start date,Tesseract OCR,contract,0.946,REJECT,16,End date is before the effective date | Could not read: signatures - a person must check,1.098,REJECT,True
+handmade/con_no_termination.docx,contract,ESCALATE,handmade,docx,no termination clause,python-docx,contract,0.874,ESCALATE,31,Could not read the contract value - a person must check it against the limit | Termination clause is missing or undefined,0.007,ESCALATE,True
+handmade/eml_legal_fwd.docx,email,ESCALATE,handmade,docx,legal notice,python-docx,email,0.913,ESCALATE,40,Legal Notice - needs a person,0.006,ESCALATE,True
+handmade/eml_complaint.pdf,email,ESCALATE,handmade,pdf,customer complaint,PyMuPDF,email,0.897,ESCALATE,40,Customer Complaint - needs a person,0.018,ESCALATE,True
+handmade/eml_approval_screenshot.png,email,ESCALATE,handmade,png,approval request,Tesseract OCR,email,0.961,ESCALATE,15,Approval Request - needs a person,0.365,ESCALATE,True
+handmade/eml_it_password.docx,email,ROUTE,handmade,docx,IT support request,python-docx,email,0.922,APPROVE,0,IT Support Request - forwarded to IT Support,0.007,APPROVE,True
+handmade/eml_vendor_quote.pdf,email,ROUTE,handmade,pdf,vendor quotation for procurement,PyMuPDF,email,0.924,APPROVE,0,Purchase Request - forwarded to Procurement,0.007,APPROVE,True
+handmade/eml_office_closed.docx,email,ARCHIVE,handmade,docx,information only,python-docx,email,0.913,APPROVE,0,"General - informational, filed",0.006,APPROVE,True
+handmade/eml_payment_photo.jpg,email,ROUTE,handmade,jpg,payment reminder for finance,Tesseract OCR,email,0.874,APPROVE,0,"General - informational, filed",0.323,APPROVE,True
+handmade/eml_tanglish_info.docx,email,ARCHIVE,handmade,docx,"information only, Tanglish",python-docx,email,0.935,APPROVE,0,"General - informational, filed",0.006,APPROVE,True
+handmade/lv_letter_casual.docx,leave,APPROVE,handmade,docx,"casual leave within balance, letter format",python-docx,leave,0.804,APPROVE,0,All business rules passed,0.013,APPROVE,True
+handmade/lv_sick_no_cert_photo.jpg,leave,ESCALATE,handmade,jpg,sick leave over 2 days without medical certificate,Tesseract OCR,leave,0.995,ESCALATE,15,Sick leave over 2 days without a medical certificate,0.292,ESCALATE,True
+handmade/lv_earned_long.pdf,leave,ESCALATE,handmade,pdf,12 days is above the 10-day automatic limit,PyMuPDF,leave,0.997,ESCALATE,15,Leave longer than 10 days needs manager approval,0.003,ESCALATE,True
+handmade/lv_whatsapp_style.png,leave,REJECT,handmade,png,asks for more days than the balance,Tesseract OCR,leave,0.99,ESCALATE,15,Could not read: leave balance - a person must check,0.879,REJECT,False
+handmade/lv_maternity.docx,leave,ESCALATE,handmade,docx,maternity leave always needs HR,python-docx,leave,0.993,ESCALATE,25,Maternity Leave needs HR verification,0.006,ESCALATE,True
+handmade/lv_one_day.pdf,leave,APPROVE,handmade,pdf,one day casual leave within balance,PyMuPDF,leave,0.992,APPROVE,0,All business rules passed,0.003,APPROVE,True
+handmade/lv_backdated.docx,leave,ESCALATE,handmade,docx,applied after the leave was taken,python-docx,leave,0.995,ESCALATE,15,Back-dated leave application,0.006,ESCALATE,True
+handmade/lv_comp_off_scan.png,leave,APPROVE,handmade,png,"compensatory off within balance, crooked scan",Tesseract OCR,leave,0.99,APPROVE,0,All business rules passed,0.32,APPROVE,True
+handmade/rpt_sales_variance.pdf,report,ESCALATE,handmade,pdf,variance beyond 15%,PyMuPDF,report,0.892,ESCALATE,15,Variance of -22.0% is beyond the 15% limit,0.006,ESCALATE,True
+handmade/rpt_project_ok.docx,report,APPROVE,handmade,docx,"on track, reviewed",python-docx,report,0.92,APPROVE,0,All business rules passed,0.006,APPROVE,True
+handmade/rpt_incident_critical.png,report,ESCALATE,handmade,png,critical incident,Tesseract OCR,report,0.921,ESCALATE,45,Critical severity incident,0.357,ESCALATE,True
+handmade/rpt_hr_attrition.docx,report,ESCALATE,handmade,docx,attrition above 20%,python-docx,report,0.938,ESCALATE,15,Attrition 24.0% is above 20%,0.006,ESCALATE,True
+handmade/rpt_finance_no_signoff.pdf,report,REJECT,handmade,pdf,reviewer sign-off missing,PyMuPDF,report,0.889,REJECT,0,Reviewer sign-off is missing,0.023,REJECT,True
+handmade/rpt_inventory_photo.jpg,report,ESCALATE,handmade,jpg,4 items below reorder level,Tesseract OCR,report,0.951,ESCALATE,15,4 items are below reorder level,0.322,ESCALATE,True
+handmade/rpt_audit_ok.docx,report,APPROVE,handmade,docx,"one audit observation, signed off",python-docx,report,0.925,APPROVE,6,All business rules passed,0.007,APPROVE,True
+holdout/h_inv_retail.pdf,invoice,APPROVE,holdout,pdf,"valid GST invoice, 'Total Amount (Rs.)' wording",PyMuPDF,invoice,0.887,APPROVE,6,All business rules passed,0.005,APPROVE,True
+holdout/h_inv_service_photo.jpg,invoice,APPROVE,holdout,jpg,valid IGST service invoice photographed,Tesseract OCR,invoice,0.934,APPROVE,6,All business rules passed,1.071,APPROVE,True
+holdout/h_inv_no_gstin.docx,invoice,ESCALATE,holdout,docx,vendor GSTIN missing,python-docx,invoice,0.819,ESCALATE,30,Vendor GSTIN is missing - GST compliance check needed,0.006,ESCALATE,True
+holdout/h_inv_mismatch_scan.png,invoice,REJECT,holdout,png,total does not equal taxable value + GST,Tesseract OCR,invoice,0.963,REJECT,0,"Grand total Rs. 75,280 does not match subtotal + GST (Rs. 71,680)",0.962,REJECT,True
+holdout/h_inv_over_limit.pdf,invoice,ESCALATE,holdout,pdf,total above the auto-approval limit,PyMuPDF,invoice,0.955,ESCALATE,40,"Total Rs. 8,20,100 is above the auto-approval limit of Rs. 5,00,000",0.003,ESCALATE,True
+holdout/h_inv_due_early.docx,invoice,REJECT,holdout,docx,due date before invoice date,python-docx,invoice,0.942,REJECT,0,Due date is earlier than the invoice date,0.006,REJECT,True
+holdout/h_inv_round_off.docx,invoice,APPROVE,holdout,docx,valid invoice with a round-off line,python-docx,invoice,0.909,APPROVE,6,All business rules passed,0.006,APPROVE,True
+holdout/h_inv_no_po_photo.jpg,invoice,ESCALATE,holdout,jpg,no purchase order reference,Tesseract OCR,invoice,0.868,ESCALATE,15,Purchase order number is missing,0.286,ESCALATE,True
+holdout/h_con_amc_ok.docx,contract,APPROVE,holdout,docx,"AMC within policy, signed by both",python-docx,contract,0.977,APPROVE,30,All business rules passed,0.007,APPROVE,True
+holdout/h_con_supply_scan.png,contract,APPROVE,holdout,png,"supply agreement within policy, crooked scan",Tesseract OCR,contract,0.964,APPROVE,38,All business rules passed,0.922,APPROVE,True
+holdout/h_con_long_term.pdf,contract,ESCALATE,holdout,pdf,term of 48 months above the limit,PyMuPDF,contract,0.799,ESCALATE,45,Term of 48 months is longer than 36 months | Could not read the contract value - a person must check it against the limit,0.005,ESCALATE,True
+holdout/h_con_unsigned_photo.jpg,contract,REJECT,holdout,jpg,vendor has not signed,Tesseract OCR,contract,0.92,REJECT,30,Contract is not signed by both parties | Could not read: end date - a person must check,1.054,REJECT,True
+holdout/h_con_high_value.docx,contract,ESCALATE,holdout,docx,annual value Rs 40 lakh above the limit,python-docx,contract,0.959,ESCALATE,70,"Value Rs. 40,00,000 per year is above Rs. 25,00,000",0.006,ESCALATE,True
+holdout/h_con_unlimited.docx,contract,ESCALATE,holdout,docx,unlimited liability,python-docx,contract,0.9,ESCALATE,70,Unlimited liability clause - legal review required,0.006,ESCALATE,True
+holdout/h_con_end_before.pdf,contract,REJECT,holdout,pdf,end date before start date,PyMuPDF,contract,0.898,REJECT,30,End date is before the effective date,0.003,REJECT,True
+holdout/h_con_no_exit.pdf,contract,ESCALATE,holdout,pdf,no termination clause,PyMuPDF,contract,0.728,ESCALATE,60,Medium confidence (73%) - a person must confirm,0.002,ESCALATE,True
+holdout/h_eml_legal.pdf,email,ESCALATE,holdout,pdf,advocate's legal notice,PyMuPDF,email,0.943,ESCALATE,40,Legal Notice - needs a person,0.02,ESCALATE,True
+holdout/h_eml_complaint_photo.jpg,email,ESCALATE,holdout,jpg,customer complaint,Tesseract OCR,email,0.895,ESCALATE,15,Customer Complaint - needs a person,0.325,ESCALATE,True
+holdout/h_eml_need_approval.docx,email,ESCALATE,holdout,docx,asks for approval of spend,python-docx,email,0.926,ESCALATE,15,Approval Request - needs a person,0.006,ESCALATE,True
+holdout/h_eml_it_laptop.docx,email,ROUTE,holdout,docx,IT support request,python-docx,email,0.934,APPROVE,0,IT Support Request - forwarded to IT Support,0.006,APPROVE,True
+holdout/h_eml_invoice_query.pdf,email,ROUTE,holdout,pdf,vendor payment query for accounts,PyMuPDF,email,0.937,APPROVE,0,Invoice Query - forwarded to Finance,0.002,APPROVE,True
+holdout/h_eml_newsletter.docx,email,ARCHIVE,holdout,docx,"internal newsletter, no action",python-docx,email,0.728,ESCALATE,30,Medium confidence (73%) - a person must confirm,0.006,APPROVE,False
+holdout/h_eml_holiday.png,email,ARCHIVE,holdout,png,"holiday notice, information only",Tesseract OCR,email,0.821,APPROVE,0,"General - informational, filed",0.321,APPROVE,True
+holdout/h_eml_hr_payslip.docx,email,ROUTE,holdout,docx,payslip query for HR,python-docx,email,0.826,APPROVE,0,"General - informational, filed",0.006,APPROVE,True
+holdout/h_lv_form_ok.pdf,leave,APPROVE,holdout,pdf,"casual leave within balance, different form labels",PyMuPDF,leave,0.961,APPROVE,0,All business rules passed,0.003,APPROVE,True
+holdout/h_lv_email_style.docx,leave,APPROVE,holdout,docx,one-day sick leave asked by e-mail,python-docx,email,0.608,ESCALATE,30,Medium confidence (61%) - a person must confirm,0.006,APPROVE,False
+holdout/h_lv_over_balance.docx,leave,REJECT,holdout,docx,asks for 4 days with only 2 left,python-docx,leave,0.996,REJECT,0,Requested 4 days but only 2 days are available,0.006,REJECT,True
+holdout/h_lv_sick_long_photo.jpg,leave,ESCALATE,holdout,jpg,"5 days sick leave, no certificate",Tesseract OCR,leave,0.997,ESCALATE,15,Sick leave over 2 days without a medical certificate,0.283,ESCALATE,True
+holdout/h_lv_paternity.pdf,leave,ESCALATE,holdout,pdf,paternity leave needs HR,PyMuPDF,leave,0.988,ESCALATE,15,Paternity Leave needs HR verification,0.003,ESCALATE,True
+holdout/h_lv_long_el.png,leave,ESCALATE,holdout,png,15 days earned leave above the automatic limit,Tesseract OCR,leave,0.997,ESCALATE,15,Leave longer than 10 days needs manager approval,0.33,ESCALATE,True
+holdout/h_lv_backdated.docx,leave,ESCALATE,holdout,docx,applied after the leave dates,python-docx,leave,0.998,ESCALATE,15,Back-dated leave application,0.006,ESCALATE,True
+holdout/h_lv_one_day_scan.png,leave,APPROVE,holdout,png,"one day casual leave within balance, scan",Tesseract OCR,leave,0.997,APPROVE,0,All business rules passed,0.33,APPROVE,True
+holdout/h_rpt_sales_ok.pdf,report,APPROVE,holdout,pdf,"variance within limit, approved",PyMuPDF,report,0.939,ESCALATE,21,Could not read: report type - a person must check,0.003,APPROVE,False
+holdout/h_rpt_sales_bad.docx,report,ESCALATE,holdout,docx,variance 18% beyond the limit,python-docx,report,0.925,ESCALATE,15,Variance of -18.0% is beyond the 15% limit,0.006,ESCALATE,True
+holdout/h_rpt_project_unsigned.docx,report,REJECT,holdout,docx,reviewer sign-off missing,python-docx,report,0.967,REJECT,0,Reviewer sign-off is missing,0.006,REJECT,True
+holdout/h_rpt_incident_low.pdf,report,APPROVE,holdout,pdf,"low-severity incident, reviewed",PyMuPDF,report,0.969,APPROVE,0,All business rules passed,0.002,APPROVE,True
+holdout/h_rpt_incident_high_photo.jpg,report,ESCALATE,holdout,jpg,high-severity incident,Tesseract OCR,report,0.967,ESCALATE,45,High severity incident,0.278,ESCALATE,True
+holdout/h_rpt_attrition_ok.png,report,APPROVE,holdout,png,"attrition within limit, reviewed",Tesseract OCR,report,0.95,APPROVE,0,All business rules passed,0.31,APPROVE,True
+holdout/h_rpt_audit_many.docx,report,ESCALATE,holdout,docx,5 audit findings above the limit,python-docx,report,0.978,ESCALATE,15,5 audit observations need management action,0.006,ESCALATE,True
+holdout/h_rpt_inventory_ok.pdf,report,APPROVE,holdout,pdf,"1 item below reorder level, within limit",PyMuPDF,report,0.969,APPROVE,0,All business rules passed,0.033,APPROVE,True

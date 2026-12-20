@@ -1,0 +1,81 @@
+file,doc_type,expected_decision,source,format,why
+handmade/inv_gt_traders.docx,invoice,APPROVE,handmade,docx,"valid GST invoice, different label wording"
+handmade/inv_cash_bill_photo.jpg,invoice,ESCALATE,handmade,jpg,no GSTIN and no PO on a shop bill
+handmade/inv_total_mismatch.pdf,invoice,REJECT,handmade,pdf,grand total does not equal subtotal + GST
+handmade/inv_high_value_photo.jpg,invoice,ESCALATE,handmade,jpg,"total above the Rs 5,00,000 auto-approval limit"
+handmade/inv_due_before_date.docx,invoice,REJECT,handmade,docx,due date is before the invoice date
+handmade/inv_amount_payable.pdf,invoice,APPROVE,handmade,pdf,"valid invoice, 'Amount Payable' wording"
+handmade/inv_igst_scan.png,invoice,APPROVE,handmade,png,"valid IGST invoice, crooked scan"
+handmade/inv_no_po.docx,invoice,ESCALATE,handmade,docx,purchase order number missing
+handmade/inv_crumpled_photo.jpg,invoice,APPROVE,handmade,jpg,valid invoice photographed at an angle
+handmade/inv_typos.pdf,invoice,APPROVE,handmade,pdf,valid invoice with spelling mistakes
+handmade/con_services_ok.pdf,contract,APPROVE,handmade,pdf,"standard terms within policy, signed by both"
+handmade/con_nda_unsigned.docx,contract,REJECT,handmade,docx,second party has not signed
+handmade/con_lease_scan.png,contract,ESCALATE,handmade,png,term of 60 months is above the 36-month limit
+handmade/con_consulting_high.docx,contract,ESCALATE,handmade,docx,"value above Rs 25,00,000 per year"
+handmade/con_unlimited.pdf,contract,ESCALATE,handmade,pdf,unlimited liability clause
+handmade/con_dates_wrong_photo.jpg,contract,REJECT,handmade,jpg,end date is before the start date
+handmade/con_no_termination.docx,contract,ESCALATE,handmade,docx,no termination clause
+handmade/eml_legal_fwd.docx,email,ESCALATE,handmade,docx,legal notice
+handmade/eml_complaint.pdf,email,ESCALATE,handmade,pdf,customer complaint
+handmade/eml_approval_screenshot.png,email,ESCALATE,handmade,png,approval request
+handmade/eml_it_password.docx,email,ROUTE,handmade,docx,IT support request
+handmade/eml_vendor_quote.pdf,email,ROUTE,handmade,pdf,vendor quotation for procurement
+handmade/eml_office_closed.docx,email,ARCHIVE,handmade,docx,information only
+handmade/eml_payment_photo.jpg,email,ROUTE,handmade,jpg,payment reminder for finance
+handmade/eml_tanglish_info.docx,email,ARCHIVE,handmade,docx,"information only, Tanglish"
+handmade/lv_letter_casual.docx,leave,APPROVE,handmade,docx,"casual leave within balance, letter format"
+handmade/lv_sick_no_cert_photo.jpg,leave,ESCALATE,handmade,jpg,sick leave over 2 days without medical certificate
+handmade/lv_earned_long.pdf,leave,ESCALATE,handmade,pdf,12 days is above the 10-day automatic limit
+handmade/lv_whatsapp_style.png,leave,REJECT,handmade,png,asks for more days than the balance
+handmade/lv_maternity.docx,leave,ESCALATE,handmade,docx,maternity leave always needs HR
+handmade/lv_one_day.pdf,leave,APPROVE,handmade,pdf,one day casual leave within balance
+handmade/lv_backdated.docx,leave,ESCALATE,handmade,docx,applied after the leave was taken
+handmade/lv_comp_off_scan.png,leave,APPROVE,handmade,png,"compensatory off within balance, crooked scan"
+handmade/rpt_sales_variance.pdf,report,ESCALATE,handmade,pdf,variance beyond 15%
+handmade/rpt_project_ok.docx,report,APPROVE,handmade,docx,"on track, reviewed"
+handmade/rpt_incident_critical.png,report,ESCALATE,handmade,png,critical incident
+handmade/rpt_hr_attrition.docx,report,ESCALATE,handmade,docx,attrition above 20%
+handmade/rpt_finance_no_signoff.pdf,report,REJECT,handmade,pdf,reviewer sign-off missing
+handmade/rpt_inventory_photo.jpg,report,ESCALATE,handmade,jpg,4 items below reorder level
+handmade/rpt_audit_ok.docx,report,APPROVE,handmade,docx,"one audit observation, signed off"
+holdout/h_inv_retail.pdf,invoice,APPROVE,holdout,pdf,"valid GST invoice, 'Total Amount (Rs.)' wording"
+holdout/h_inv_service_photo.jpg,invoice,APPROVE,holdout,jpg,valid IGST service invoice photographed
+holdout/h_inv_no_gstin.docx,invoice,ESCALATE,holdout,docx,vendor GSTIN missing
+holdout/h_inv_mismatch_scan.png,invoice,REJECT,holdout,png,total does not equal taxable value + GST
+holdout/h_inv_over_limit.pdf,invoice,ESCALATE,holdout,pdf,total above the auto-approval limit
+holdout/h_inv_due_early.docx,invoice,REJECT,holdout,docx,due date before invoice date
+holdout/h_inv_round_off.docx,invoice,APPROVE,holdout,docx,valid invoice with a round-off line
+holdout/h_inv_no_po_photo.jpg,invoice,ESCALATE,holdout,jpg,no purchase order reference
+holdout/h_con_amc_ok.docx,contract,APPROVE,holdout,docx,"AMC within policy, signed by both"
+holdout/h_con_supply_scan.png,contract,APPROVE,holdout,png,"supply agreement within policy, crooked scan"
+holdout/h_con_long_term.pdf,contract,ESCALATE,holdout,pdf,term of 48 months above the limit
+holdout/h_con_unsigned_photo.jpg,contract,REJECT,holdout,jpg,vendor has not signed
+holdout/h_con_high_value.docx,contract,ESCALATE,holdout,docx,annual value Rs 40 lakh above the limit
+holdout/h_con_unlimited.docx,contract,ESCALATE,holdout,docx,unlimited liability
+holdout/h_con_end_before.pdf,contract,REJECT,holdout,pdf,end date before start date
+holdout/h_con_no_exit.pdf,contract,ESCALATE,holdout,pdf,no termination clause
+holdout/h_eml_legal.pdf,email,ESCALATE,holdout,pdf,advocate's legal notice
+holdout/h_eml_complaint_photo.jpg,email,ESCALATE,holdout,jpg,customer complaint
+holdout/h_eml_need_approval.docx,email,ESCALATE,holdout,docx,asks for approval of spend
+holdout/h_eml_it_laptop.docx,email,ROUTE,holdout,docx,IT support request
+holdout/h_eml_invoice_query.pdf,email,ROUTE,holdout,pdf,vendor payment query for accounts
+holdout/h_eml_newsletter.docx,email,ARCHIVE,holdout,docx,"internal newsletter, no action"
+holdout/h_eml_holiday.png,email,ARCHIVE,holdout,png,"holiday notice, information only"
+holdout/h_eml_hr_payslip.docx,email,ROUTE,holdout,docx,payslip query for HR
+holdout/h_lv_form_ok.pdf,leave,APPROVE,holdout,pdf,"casual leave within balance, different form labels"
+holdout/h_lv_email_style.docx,leave,APPROVE,holdout,docx,one-day sick leave asked by e-mail
+holdout/h_lv_over_balance.docx,leave,REJECT,holdout,docx,asks for 4 days with only 2 left
+holdout/h_lv_sick_long_photo.jpg,leave,ESCALATE,holdout,jpg,"5 days sick leave, no certificate"
+holdout/h_lv_paternity.pdf,leave,ESCALATE,holdout,pdf,paternity leave needs HR
+holdout/h_lv_long_el.png,leave,ESCALATE,holdout,png,15 days earned leave above the automatic limit
+holdout/h_lv_backdated.docx,leave,ESCALATE,holdout,docx,applied after the leave dates
+holdout/h_lv_one_day_scan.png,leave,APPROVE,holdout,png,"one day casual leave within balance, scan"
+holdout/h_rpt_sales_ok.pdf,report,APPROVE,holdout,pdf,"variance within limit, approved"
+holdout/h_rpt_sales_bad.docx,report,ESCALATE,holdout,docx,variance 18% beyond the limit
+holdout/h_rpt_project_unsigned.docx,report,REJECT,holdout,docx,reviewer sign-off missing
+holdout/h_rpt_incident_low.pdf,report,APPROVE,holdout,pdf,"low-severity incident, reviewed"
+holdout/h_rpt_incident_high_photo.jpg,report,ESCALATE,holdout,jpg,high-severity incident
+holdout/h_rpt_attrition_ok.png,report,APPROVE,holdout,png,"attrition within limit, reviewed"
+holdout/h_rpt_audit_many.docx,report,ESCALATE,holdout,docx,5 audit findings above the limit
+holdout/h_rpt_inventory_ok.pdf,report,APPROVE,holdout,pdf,"1 item below reorder level, within limit"

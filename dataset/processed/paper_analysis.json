@@ -1,0 +1,206 @@
+{
+  "baselines": [
+    {
+      "model": "Logistic regression (shipped)",
+      "train_seconds": 0.16,
+      "template_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 400
+      },
+      "handmade": {
+        "accuracy": 0.975,
+        "macro_f1": 0.9761,
+        "n": 80
+      }
+    },
+    {
+      "model": "Multinomial Naive Bayes",
+      "train_seconds": 0.01,
+      "template_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 400
+      },
+      "handmade": {
+        "accuracy": 0.9875,
+        "macro_f1": 0.9871,
+        "n": 80
+      }
+    },
+    {
+      "model": "Linear SVM",
+      "train_seconds": 0.09,
+      "template_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 400
+      },
+      "handmade": {
+        "accuracy": 0.9875,
+        "macro_f1": 0.9875,
+        "n": 80
+      }
+    },
+    {
+      "model": "Keyword rules (no training)",
+      "train_seconds": 0.0,
+      "template_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 400
+      },
+      "handmade": {
+        "accuracy": 0.9875,
+        "macro_f1": 0.9875,
+        "n": 80
+      }
+    }
+  ],
+  "template_decisions": {
+    "documents": 2000,
+    "labels": [
+      "APPROVE",
+      "REJECT",
+      "ESCALATE"
+    ],
+    "confusion_matrix": [
+      [
+        1064,
+        2,
+        9
+      ],
+      [
+        0,
+        204,
+        2
+      ],
+      [
+        0,
+        0,
+        719
+      ]
+    ],
+    "decision_accuracy": 0.9935,
+    "sent_to_person": 0.365,
+    "should_go_to_person": 0.3595,
+    "decided_automatically": 0.635,
+    "risky": 925,
+    "risky_wrongly_approved": 0,
+    "confidence_below_0_95": 1,
+    "by_format": {
+      "docx": {
+        "n": 665,
+        "decision_accuracy": 1.0,
+        "sent_to_person": 0.3353
+      },
+      "pdf": {
+        "n": 670,
+        "decision_accuracy": 1.0,
+        "sent_to_person": 0.3507
+      },
+      "scanned_image": {
+        "n": 665,
+        "decision_accuracy": 0.9805,
+        "sent_to_person": 0.409
+      }
+    }
+  },
+  "threshold_sweep": [
+    {
+      "high_confidence": 0.5,
+      "n": 80,
+      "decision_accuracy": 0.9625,
+      "sent_to_person": 0.475,
+      "clean_decided_automatically": 0.9394,
+      "risky_wrongly_approved": 0
+    },
+    {
+      "high_confidence": 0.55,
+      "n": 80,
+      "decision_accuracy": 0.9625,
+      "sent_to_person": 0.475,
+      "clean_decided_automatically": 0.9394,
+      "risky_wrongly_approved": 0
+    },
+    {
+      "high_confidence": 0.6,
+      "n": 80,
+      "decision_accuracy": 0.9625,
+      "sent_to_person": 0.475,
+      "clean_decided_automatically": 0.9394,
+      "risky_wrongly_approved": 0
+    },
+    {
+      "high_confidence": 0.65,
+      "n": 80,
+      "decision_accuracy": 0.95,
+      "sent_to_person": 0.4875,
+      "clean_decided_automatically": 0.9091,
+      "risky_wrongly_approved": 0
+    },
+    {
+      "high_confidence": 0.7,
+      "n": 80,
+      "decision_accuracy": 0.95,
+      "sent_to_person": 0.4875,
+      "clean_decided_automatically": 0.9091,
+      "risky_wrongly_approved": 0
+    },
+    {
+      "high_confidence": 0.75,
+      "n": 80,
+      "decision_accuracy": 0.9375,
+      "sent_to_person": 0.5,
+      "clean_decided_automatically": 0.8788,
+      "risky_wrongly_approved": 0
+    },
+    {
+      "high_confidence": 0.8,
+      "n": 80,
+      "decision_accuracy": 0.9375,
+      "sent_to_person": 0.5,
+      "clean_decided_automatically": 0.8788,
+      "risky_wrongly_approved": 0
+    },
+    {
+      "high_confidence": 0.85,
+      "n": 80,
+      "decision_accuracy": 0.9,
+      "sent_to_person": 0.5375,
+      "clean_decided_automatically": 0.7879,
+      "risky_wrongly_approved": 0
+    },
+    {
+      "high_confidence": 0.9,
+      "n": 80,
+      "decision_accuracy": 0.825,
+      "sent_to_person": 0.6125,
+      "clean_decided_automatically": 0.6667,
+      "risky_wrongly_approved": 0
+    },
+    {
+      "high_confidence": 0.95,
+      "n": 80,
+      "decision_accuracy": 0.6375,
+      "sent_to_person": 0.8,
+      "clean_decided_automatically": 0.3333,
+      "risky_wrongly_approved": 0
+    }
+  ],
+  "scan_errors": {
+    "wrong_scans": 13,
+    "direction": {
+      "APPROVE -> ESCALATE": 9,
+      "REJECT -> ESCALATE": 2,
+      "APPROVE -> REJECT": 2
+    },
+    "causes": {
+      "Leave balance not read": 6,
+      "Supplier GSTIN not read": 2,
+      "Date not read": 2,
+      "Number misread, so wrongly rejected": 2,
+      "Amount or total not read": 1
+    }
+  }
+}
